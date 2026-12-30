@@ -5,9 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>فاطمة الزهراء بن مسعود</title>
 <style>
+@font-face{font-family:Risala;font-weight:400;font-display:swap;src:url(assets/risala.otf) format("opentype")}
+
 /* VOICE  personal studio, confident and warm
    IDEA   her portrait's world: deep space lit by one orange sun; every piece of work shown in its natural device
-   COLOUR ink #0D0C0B, ember orange #FF6A1A, smoke glass, warm white
+   COLOUR ink #0A0506, ember orange #F50505, smoke glass, warm white
    TYPE   Bobby Arabic + a handwritten accent
    LAYOUT same composition on laptop and phone, only smaller; showpieces scale to fit, reels swipe sideways */
 @font-face{font-family:Bobby;font-weight:300;font-display:swap;src:url(assets/bobby-light.woff) format("woff")}
@@ -15,10 +17,10 @@
 @font-face{font-family:Bobby;font-weight:700;font-display:swap;src:url(assets/bobby-bold.woff) format("woff")}
 @font-face{font-family:Hand;font-display:swap;src:url(assets/hk.ttf) format("truetype")}
 @font-face{font-family:Vb;font-weight:900;src:url(assets/shefra/V-Black.woff) format("woff")}
-:root{color-scheme:dark;--bg:#0D0C0B;--ink:#F6F1EC;--mute:#B9B0A8;--or:#FF6A1A;--or2:#FF9A3D;--line:rgba(255,255,255,.10);--glass:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.025));--og:linear-gradient(140deg,#FFB067 0%,#FF8A2A 40%,#FF6A1A 70%,#E04E00 100%)}
+:root{color-scheme:dark;--bg:#0A0506;--ink:#F6F1EC;--mute:#BDB1B2;--or:#F50505;--or2:#FF3B30;--line:rgba(255,255,255,.16);--glass:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.025));--og:linear-gradient(140deg,#FF6A5E 0%,#FF1F1F 40%,#F50505 70%,#B40000 100%)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.8 Bobby,Tahoma,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.8 Risala,Bobby,Tahoma,sans-serif;overflow-x:clip}
 img,video{display:block;max-width:100%}
 a{color:inherit}h1,h2,h3,p{margin:0}
 h1,h2,h3{line-height:1.25;font-weight:700;text-wrap:balance}
@@ -27,27 +29,27 @@ h1,h2,h3{line-height:1.25;font-weight:700;text-wrap:balance}
 .sec{padding-top:clamp(56px,8vw,100px)}
 .st{position:relative;display:inline-block;font-size:clamp(28px,4.6vw,52px);margin-bottom:clamp(20px,3vw,34px);z-index:0}
 .st::before{content:"";position:absolute;z-index:-1;width:1.5em;height:1.5em;border-radius:50%;background:var(--og);inset-inline-start:-.45em;top:-.3em;opacity:.9;filter:blur(.5px)}
-.st::after{content:"";position:absolute;z-index:-1;width:2.4em;height:1em;border:2px solid var(--or2);border-radius:50%;inset-inline-start:-.9em;top:.05em;transform:rotate(-14deg);opacity:.7;box-shadow:0 0 14px rgba(255,106,26,.8)}
+.st::after{content:"";position:absolute;z-index:-1;width:2.4em;height:1em;border:2px solid var(--or2);border-radius:50%;inset-inline-start:-.9em;top:.05em;transform:rotate(-14deg);opacity:.7;box-shadow:0 0 14px rgba(245,5,5,.8)}
 .sub{display:flex;align-items:center;gap:12px;margin:clamp(34px,5vw,60px) 0 16px;font-size:clamp(19px,2.2vw,26px)}
-.sub::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--og);box-shadow:0 0 0 5px rgba(255,106,26,.18),0 0 18px var(--or)}
+.sub::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--og);box-shadow:0 0 0 5px rgba(245,5,5,.18),0 0 18px var(--or)}
 .sub small{font-size:.62em;color:var(--mute);font-weight:400}
 .plate{border-radius:clamp(14px,2vw,24px);overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.9),inset 0 0 0 1px var(--line)}
 .plate img{width:100%;height:100%;object-fit:cover}
-.spark{position:absolute;pointer-events:none;inset:0;background-image:radial-gradient(circle,var(--or2) 0 2px,transparent 3px),radial-gradient(circle,var(--or) 0 1.5px,transparent 2.5px),radial-gradient(circle,#FFB067 0 1px,transparent 2px);background-size:140px 110px,90px 130px,60px 70px;background-position:10px 20px,40px 60px,25px 5px;opacity:.35;-webkit-mask-image:radial-gradient(closest-side,#000,transparent);mask-image:radial-gradient(closest-side,#000,transparent)}
+.spark{position:absolute;pointer-events:none;inset:0;background-image:radial-gradient(circle,var(--or2) 0 2px,transparent 3px),radial-gradient(circle,var(--or) 0 1.5px,transparent 2.5px),radial-gradient(circle,#FF6A5E 0 1px,transparent 2px);background-size:140px 110px,90px 130px,60px 70px;background-position:10px 20px,40px 60px,25px 5px;opacity:.35;-webkit-mask-image:radial-gradient(closest-side,#000,transparent);mask-image:radial-gradient(closest-side,#000,transparent)}
 .fit{position:relative;width:100%}
 .fit>.stage{position:absolute;top:0;right:50%;transform-origin:top center}
 /* faint space behind everything */
-.space{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:radial-gradient(900px 700px at 100% 0%,rgba(255,106,26,.12),transparent 65%),radial-gradient(900px 800px at 0% 55%,rgba(255,106,26,.07),transparent 65%),var(--bg)}
+.space{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:radial-gradient(900px 700px at 100% 0%,rgba(245,5,5,.12),transparent 65%),radial-gradient(900px 800px at 0% 55%,rgba(245,5,5,.07),transparent 65%),var(--bg)}
 .space .stars{position:absolute;inset:-50%;background-image:radial-gradient(circle,rgba(255,255,255,.55) 0 1px,transparent 1.6px),radial-gradient(circle,rgba(255,170,110,.5) 0 1px,transparent 1.8px),radial-gradient(circle,rgba(255,255,255,.35) 0 .8px,transparent 1.3px);background-size:190px 170px,260px 230px,90px 110px;background-position:0 0,60px 90px,30px 15px;opacity:.5}
-.space .pl{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 28%,#FFB067,#C2470A 55%,#2a1206 100%);box-shadow:inset -18px -22px 40px rgba(0,0,0,.6);opacity:.16}
-.space .orb{position:absolute;border:1.5px solid rgba(255,154,61,.35);border-radius:50%;opacity:.35}
+.space .pl{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 28%,#FF6A5E,#8E0000 55%,#240000 100%);box-shadow:inset -18px -22px 40px rgba(0,0,0,.6);opacity:.16}
+.space .orb{position:absolute;border:1.5px solid rgba(255,59,48,.35);border-radius:50%;opacity:.35}
 .space .vl{position:absolute;width:1px;background:linear-gradient(transparent,rgba(255,255,255,.18),transparent)}
 .space .vl::after{content:"";position:absolute;left:-3px;top:40%;width:7px;height:7px;border-radius:50%;background:var(--or);opacity:.6}
-.space .neb{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(255,106,26,.16),transparent);filter:blur(30px)}
+.space .neb{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(245,5,5,.16),transparent);filter:blur(30px)}
 /* iPhone 17 Pro Max, cosmic orange */
 .ip{position:relative;padding:1.4%;border-radius:14.5%/6.8%;background:linear-gradient(150deg,#FFC08F,#F57A2A 22%,#D9560F 55%,#FF9A55 80%,#B9470C);box-shadow:inset 0 0 0 1px rgba(255,255,255,.5),0 40px 60px -26px rgba(0,0,0,.95)}
 .ip .sc{box-shadow:0 0 0 2px #000}
-.sb{mix-blend-mode:difference;position:absolute;z-index:4;top:2.4%;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:0 9%;direction:ltr;color:#fff;font:700 clamp(8px,1.1vw,13px)/1 Bobby,sans-serif;text-shadow:0 1px 4px rgba(0,0,0,.6);pointer-events:none}
+.sb{mix-blend-mode:difference;position:absolute;z-index:4;top:2.4%;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:0 9%;direction:ltr;color:#fff;font:700 clamp(8px,1.1vw,13px)/1 Risala,Bobby,sans-serif;text-shadow:0 1px 4px rgba(0,0,0,.6);pointer-events:none}
 .sb .bt{display:inline-flex;align-items:center;justify-content:center;min-width:2.3em;height:1.25em;border-radius:.35em;background:#fff;color:#000;text-shadow:none;font-size:.82em;position:relative}
 .sb .bt::after{content:"";position:absolute;right:-.22em;top:35%;width:.14em;height:30%;border-radius:0 2px 2px 0;background:rgba(255,255,255,.8)}
 .ip::before,.ip::after{content:"";position:absolute;width:1.6%;border-radius:3px;background:linear-gradient(#FFB27A,#C9540E)}
@@ -72,9 +74,9 @@ h1,h2,h3{line-height:1.25;font-weight:700;text-wrap:balance}
 .nav b{font-size:clamp(14px,1.6vw,17px);padding-inline:12px;white-space:nowrap}
 .nav nav{display:flex;gap:2px}
 .nav nav a{padding:8px 13px;border-radius:999px;text-decoration:none;font-weight:700;font-size:14px;color:var(--mute);white-space:nowrap}
-.nav nav a:hover{color:var(--ink);background:rgba(255,255,255,.06)}
+.nav nav a:hover{color:var(--ink);background:#1A0D0F}
 @media(max-width:760px){.nav nav{display:none}}
-.wa{position:relative;display:inline-flex;align-items:center;gap:12px;padding:6px 8px 6px 20px;border-radius:999px;text-decoration:none;font-weight:700;color:#E04E00;background:linear-gradient(135deg,#FFFFFF,#FFF1E5 45%,#FFE0C6);box-shadow:inset 0 1px 0 #fff,inset 0 -2px 0 rgba(224,78,0,.12),0 14px 30px -14px rgba(255,106,26,.75);overflow:hidden;white-space:nowrap;transition:transform .2s}
+.wa{position:relative;display:inline-flex;align-items:center;gap:12px;padding:6px 8px 6px 20px;border-radius:999px;text-decoration:none;font-weight:700;color:#B40000;background:linear-gradient(135deg,#FFFFFF,#FFF1E5 45%,#FFE0C6);box-shadow:inset 0 1px 0 #fff,inset 0 -2px 0 rgba(224,78,0,.12),0 14px 30px -14px rgba(245,5,5,.75);overflow:hidden;white-space:nowrap;transition:transform .2s}
 .wa:hover{transform:translateY(-2px)}
 .wa::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.9),transparent);animation:shine 3.4s ease-in-out infinite}
 @keyframes shine{0%,60%{left:-60%}100%{left:130%}}
@@ -83,10 +85,11 @@ h1,h2,h3{line-height:1.25;font-weight:700;text-wrap:balance}
 .wa--lg{font-size:clamp(16px,1.8vw,19px);padding:8px 10px 8px 26px}.wa--lg i{width:52px;height:52px}.wa--lg svg{width:28px;height:28px}
 </style>
 <header class="nav glass">
-  <b>فاطمة الزهراء بن مسعود</b>
+  <b class="logo"><img src="assets/portrait.jpg" alt="">فاطمة الزهراء<i>.</i></b>
   <nav aria-label="الأقسام"><a href="#offer">ماذا أقدّم</a><a href="#work">الأعمال السابقة</a><a href="#tools">الأدوات</a></nav>
-  <a class="wa" href="https://wa.me/213780323384" aria-label="تواصل عبر واتساب"><span>واتساب</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg></i></a>
+  
 </header>
+<a class="side" href="https://wa.me/213780323384" aria-label="تواصل عبر واتساب"><i><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg></i><span>واتساب</span></a>
 
 <style>
 .hero{position:relative;padding-top:clamp(26px,4vw,54px)}
@@ -94,16 +97,16 @@ h1,h2,h3{line-height:1.25;font-weight:700;text-wrap:balance}
 .hb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hb .nmw{position:absolute;top:44px;right:100px;display:grid;justify-items:start;line-height:1.02}
 .hb .n1{font-size:104px;font-weight:700;color:#F6F1EC;text-shadow:0 10px 40px rgba(0,0,0,.45)}
-.hb .n2{font-size:60px;line-height:1.15;font-weight:700;color:#FF8A2A;background:rgba(13,12,11,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,154,61,.4);border-radius:22px;padding:2px 22px 8px;margin-bottom:8px}
+.hb .n2{font-size:60px;line-height:1.15;font-weight:700;color:#FF1F1F;background:rgba(10,5,6,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,59,48,.4);border-radius:22px;padding:2px 22px 8px;margin-bottom:8px}
 .hb .cap{position:absolute;right:40px;bottom:34px;display:grid;gap:6px;justify-items:start}
-.hb .cap p{background:rgba(13,12,11,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:6px 18px;font-weight:700;font-size:20px}
+.hb .cap p{background:rgba(10,5,6,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:6px 18px;font-weight:700;font-size:20px}
 .hb .rl{color:var(--or2)}
 .hb .lc{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:16px!important}
 .hb .lc::before{content:"";width:9px;height:9px;border-radius:50%;background:#3BE07A;box-shadow:0 0 0 4px rgba(59,224,122,.2)}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 /* outlined boxes */
-.ol{position:relative;border-radius:clamp(14px,2vw,26px);background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015))}
-.ol::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:linear-gradient(140deg,rgba(255,154,61,.9),rgba(255,255,255,.12) 40%,rgba(255,255,255,.05) 70%,rgba(255,106,26,.55));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.ol{position:relative;border-radius:clamp(14px,2vw,26px);background:linear-gradient(160deg,#1A0D0F,#110809)}
+.ol::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:linear-gradient(140deg,rgba(255,59,48,.9),rgba(255,255,255,.12) 40%,rgba(255,255,255,.05) 70%,rgba(245,5,5,.55));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
 .ol::after{content:"";position:absolute;top:10px;inset-inline-end:10px;width:12px;height:12px;border-top:2px solid var(--or2);border-inline-end:2px solid var(--or2);border-start-end-radius:4px;opacity:.9}
 .info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(6px,1.2vw,14px);margin-top:clamp(10px,2vw,18px)}
 .info .ol{display:flex;align-items:center;gap:clamp(8px,1.4vw,16px);padding:clamp(10px,1.6vw,18px)}
@@ -116,35 +119,36 @@ h1,h2,h3{line-height:1.25;font-weight:700;text-wrap:balance}
 .stat span{position:relative;color:var(--mute);font-size:clamp(10.5px,1.35vw,15px);line-height:1.5;display:block}
 </style>
 <section class="hero wrap">
-  <div class="fit" data-w="1000" data-h="563"><div class="stage"><div class="hb">
-    <img class="bgi" src="assets/me_bg.jpg" alt="">
-    <div class="nmw" aria-hidden="true"><span class="n1">فاطمة</span><span class="n1">الزهراء</span></div>
-    <img class="cut" src="assets/me_cut.webp" alt="فاطمة الزهراء بن مسعود">
-    <div class="cap"><span class="n2" aria-hidden="true">بن مسعود</span><p class="rl">مصممة جرافيك ومنتجات رقمية</p><p class="lc">الجزائر | متاحة لمشاريع جديدة</p></div>
-  </div></div></div>
-  <h1 class="vh">فاطمة الزهراء بن مسعود</h1>
+  <div class="hx">
+    <div class="hx-bg" aria-hidden="true"><i class="ln" style="right:7%;height:34%"></i><i class="ln" style="right:19%;height:18%"></i><i class="ln" style="left:9%;height:46%"></i><i class="ln" style="left:24%;height:22%"></i><span class="orb o1"></span><span class="orb o2"></span></div>
+    <div class="hx-av"><span class="ring"></span><img src="assets/portrait.jpg" alt="فاطمة الزهراء بن مسعود" width="640" height="640"></div>
+    <h1 class="hx-name">فاطمة الزهراء<b>.</b><span>بن مسعود</span></h1>
+    <p class="hx-role">مصممة جرافيك ومنتجات رقمية</p>
+    <p class="hx-loc">الجزائر | متاحة لمشاريع جديدة</p>
+  </div>
 <div class="info">
     <div class="ol"><b>2026</b><p>ماجستير في إدارة الأعمال<small>الجزائر</small></p></div>
     <div class="ol"><b>2024</b><p>بكالوريوس في إدارة الأعمال<small>الجزائر</small></p></div>
   </div>
   <div class="stats">
-    <div class="stat ol"><b>9</b><span>سنوات في التصميم</span></div>
+    <div class="stat ol"><b>9</b><span>سنوات في التصميم على Canva</span></div>
     <div class="stat ol"><b>+2</b><span>سنتان في الذكاء الاصطناعي</span></div>
-    <div class="stat ol"><b>+2</b><span>سنتان في المنتجات الرقمية والتسويق</span></div>
+    <div class="stat ol"><b>+2</b><span>سنتان في المنتجات الرقمية</span></div>
+    <div class="stat ol"><b>+2</b><span>سنتان في التسويق</span></div>
     <div class="stat ol"><b>MBA</b><span>ماجستير إدارة الأعمال</span></div>
   </div>
 </section>
 
 <style>
-.sel{position:relative;margin:0 auto clamp(26px,4vw,44px);padding:clamp(22px,4vw,46px) clamp(14px,3vw,40px);text-align:center;border:2px dashed rgba(255,154,61,.85);border-radius:4px}
-.sel i.h{position:absolute;width:clamp(9px,1.2vw,14px);aspect-ratio:1;background:var(--or);box-shadow:0 0 12px rgba(255,106,26,.8)}
+.sel{position:relative;margin:0 auto clamp(26px,4vw,44px);padding:clamp(22px,4vw,46px) clamp(14px,3vw,40px);text-align:center;border:2px dashed rgba(255,59,48,.85);border-radius:4px}
+.sel i.h{position:absolute;width:clamp(9px,1.2vw,14px);aspect-ratio:1;background:var(--or);box-shadow:0 0 12px rgba(245,5,5,.8)}
 .sel .k{display:flex;justify-content:center;align-items:center;gap:10px;color:var(--ink);font-size:clamp(12px,1.4vw,16px)}
 .sel .k em{font-style:normal;border:1px solid var(--line);border-radius:999px;padding:2px 12px;direction:ltr}
 .sel h2{font-size:clamp(28px,5.6vw,70px);margin-top:6px}
 .sel h2{color:#fff}.sel h2 span{color:var(--or)}
 .sel .cur{position:absolute;bottom:clamp(-30px,-3vw,-20px);right:clamp(-14px,-1.5vw,-8px);display:flex;align-items:flex-start;gap:4px;direction:ltr}
-.sel .cur svg{width:clamp(22px,2.6vw,32px);filter:drop-shadow(0 4px 10px rgba(255,106,26,.6))}
-.sel .cur span{margin-top:clamp(16px,2vw,24px);background:var(--og);color:#160800;font-weight:700;font-size:clamp(11px,1.2vw,14px);padding:2px 10px;border-radius:6px;direction:rtl}
+.sel .cur svg{width:clamp(22px,2.6vw,32px);filter:drop-shadow(0 4px 10px rgba(245,5,5,.6))}
+.sel .cur span{margin-top:clamp(16px,2vw,24px);background:var(--og);color:#FFFFFF;font-weight:700;font-size:clamp(11px,1.2vw,14px);padding:2px 10px;border-radius:6px;direction:rtl}
 .offer{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(8px,1.2vw,14px)}
 .sv{position:relative;border-radius:clamp(16px,2.2vw,26px);padding:clamp(12px,1.8vw,22px);display:grid;gap:6px;align-content:start;transition:transform .3s}
 .sv img{width:clamp(56px,6.4vw,84px);height:auto;margin-bottom:4px}
@@ -155,12 +159,12 @@ h1,h2,h3{line-height:1.25;font-weight:700;text-wrap:balance}
 @media(max-width:700px){.offer{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section class="sec wrap" id="offer">
-  <div class="sel">
-    <i class="h" style="top:-7px;right:-7px"></i><i class="h" style="top:-7px;left:-7px"></i><i class="h" style="bottom:-7px;right:-7px"></i><i class="h" style="bottom:-7px;left:-7px"></i><i class="h" style="top:calc(50% - 6px);right:-7px"></i><i class="h" style="top:calc(50% - 6px);left:-7px"></i><i class="h" style="top:-7px;left:calc(50% - 6px)"></i><i class="h" style="bottom:-7px;left:calc(50% - 6px)"></i>
-    <p class="k">ماذا أقدّم <em>2026</em></p>
-    <h2>أحوّل الفكرة إلى <span>تصميمٍ جذّاب</span></h2>
-    <div class="cur" aria-hidden="true"><svg viewBox="0 0 24 28"><path d="M2 2l19 11-8.5 2.2L9 24z" fill="#FF6A1A" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
-  </div>
+  <p class="kk">ماذا أقدّم <em>2026</em></p>
+  <div class="selw"><div class="sel">
+    <i class="h a"></i><i class="h b"></i><i class="h c"></i><i class="h d"></i><i class="h e"></i><i class="h f"></i><i class="h g"></i><i class="h j"></i>
+    <h2>أحوّل الفكرة إلى <span>تصميم جذّاب</span></h2>
+    <div class="cur" aria-hidden="true"><svg viewBox="0 0 24 28" width="30" height="35"><path d="M2 2l19 11-8.5 2.2L9 24z" fill="#F50505" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+  </div></div>
   <div class="offer" id="offerGrid"></div>
 </section>
 
@@ -212,20 +216,8 @@ h1,h2,h3{line-height:1.25;font-weight:700;text-wrap:balance}
 .b-sw div:last-child{border-radius:26px;height:80px}
 .b-sw small{display:block;direction:ltr;font-size:12px;font-weight:400;line-height:1}
 </style>
-  <p class="sub">الهوية البصرية <small>أكاديمية شفرة</small></p>
-  <div class="fit" data-w="1000" data-h="1240"><div class="stage"><div class="bento">
-    <div class="b-logo L"><img src="assets/shefra/logo-black.png" alt="شعار أكاديمية شفرة"></div>
-    <div class="b-phone K"><div class="hand"><div class="scr"><span class="tm">05:03</span><div class="app me"><i></i>شفرة</div></div></div></div>
-    <div class="b-tab Y"><div class="t"><img src="assets/shefra/mark-black.png" alt="">أكاديمية شفرة</div><div class="u"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>أكاديمية شفرة</div></div>
-    <div class="b-cards"><div class="bc b2" style="left:30px;top:40px;transform:rotate(-14deg)"><img src="assets/shefra/logo-black.png" alt=""></div><div class="bc" style="left:62px;top:120px;transform:rotate(-6deg)"><img src="assets/shefra/logo-yellow.png" alt="بطاقة العمل"></div></div>
-    <div class="b-story K"><div class="st2"><div class="bars"><i></i><i></i><i></i><i></i></div><div class="who"><i></i>أكاديمية شفرة</div><img src="assets/shefra/r3.jpg" alt="ستوري أكاديمية شفرة"></div></div>
-    <div class="b-prof K"><div class="av"></div><b>أكاديمية شفرة</b><small>منتجات رقمية بالذكاء الاصطناعي</small><span class="fl">متابعة</span></div>
-    <div class="b-fonts"><div class="Y"><img src="assets/shefra/word-black.png" alt="خط أرسلان" style="width:52%"><b>Arslan</b></div><div class="K"><span style="font-family:Vb,sans-serif;font-weight:900;font-size:40px;line-height:1">أب <span style="color:#FCEF1F">Aa</span></span><b>Vesterbro</b></div></div>
-    <div class="b-sw"><div style="background:#F5F5F3;color:#111">فاتح<small>#F5F5F3</small></div><div style="background:linear-gradient(160deg,#F0F0ED,#DCDCD8);color:#111">رمادي<small>#E8E8E5</small></div><div style="background:#111;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)">فحمي<small>#111111</small></div><div class="Y">أصفر<small>#FCEF1F</small></div></div>
-  </div></div></div>
-
-<style>
-.menu{position:relative;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center;gap:clamp(8px,1.4vw,16px);border-radius:clamp(20px,3vw,36px);padding:clamp(18px,3vw,40px) clamp(10px,2vw,24px);background:radial-gradient(500px 400px at 85% 10%,rgba(255,106,26,.18),transparent 70%),var(--glass);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px var(--line);overflow:visible}
+  <style>
+.menu{position:relative;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center;gap:clamp(8px,1.4vw,16px);border-radius:clamp(20px,3vw,36px);padding:clamp(18px,3vw,40px) clamp(10px,2vw,24px);background:radial-gradient(500px 400px at 85% 10%,rgba(245,5,5,.18),transparent 70%),var(--glass);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px var(--line);overflow:visible}
 .menu .plate{aspect-ratio:1056/1490;position:relative;z-index:2}
 .menu .bookwrap{position:relative;z-index:2}
 .oli{position:absolute;pointer-events:none;z-index:3;filter:drop-shadow(0 10px 14px rgba(0,0,0,.5)) brightness(1.15)}
@@ -235,18 +227,9 @@ h1,h2,h3{line-height:1.25;font-weight:700;text-wrap:balance}
 .leaves{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:4;border-radius:inherit}
 .leaves i{position:absolute;top:-30px;width:clamp(10px,1.4vw,18px);aspect-ratio:1/2.6;border-radius:100% 0;background:linear-gradient(135deg,#8FA67A,#4E6B3A);opacity:.85;animation:fall linear infinite}
 @keyframes fall{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(40px,50vh) rotate(160deg)}100%{transform:translate(-20px,110vh) rotate(340deg)}}
-</style>
-  <p class="sub">قائمة الطعام <small>مطعم إليفيا</small></p>
-  <div class="menu">
-    <img class="oli tl" src="assets/olive_tl.png" alt="" aria-hidden="true"><img class="oli br" src="assets/olive_br.png" alt="" aria-hidden="true">
-    <div class="leaves" aria-hidden="true"><i style="left:8%;animation-duration:11s;animation-delay:-2s"></i><i style="left:22%;animation-duration:14s;animation-delay:-7s"></i><i style="left:40%;animation-duration:12s;animation-delay:-4s"></i><i style="left:58%;animation-duration:15s;animation-delay:-10s"></i><i style="left:72%;animation-duration:13s;animation-delay:-1s"></i><i style="left:88%;animation-duration:16s;animation-delay:-6s"></i></div>
-    <div class="plate"><img src="assets/menu_mock.jpg" alt="قائمة طعام إليفيا مطبوعة على الطاولة" loading="lazy"></div>
-    <div class="bookwrap"><div class="fbk" data-p="mn" data-n="11"></div><p class="bcap">قائمة إليفيا · 12 صفحة</p></div>
-  </div>
-
-<style>
-.ig{width:1000px;height:640px;position:relative;border-radius:40px;overflow:hidden;background:radial-gradient(520px 300px at 50% 110%,rgba(255,106,26,.45),transparent 70%),linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px var(--line);perspective:1400px}
-.ig .sun{position:absolute;left:50%;bottom:-210px;width:420px;height:420px;margin-left:-210px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFC08A,#FF6A1A 50%,#A83A00);box-shadow:0 0 140px 30px rgba(255,106,26,.45)}
+</style><style>
+.ig{width:1000px;height:640px;position:relative;border-radius:40px;overflow:hidden;background:radial-gradient(520px 300px at 50% 110%,rgba(245,5,5,.45),transparent 70%),linear-gradient(160deg,#1D0C0E,#0E0607);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px var(--line);perspective:1400px}
+.ig .sun{position:absolute;left:50%;bottom:-210px;width:420px;height:420px;margin-left:-210px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFC08A,#F50505 50%,#A83A00);box-shadow:0 0 140px 30px rgba(245,5,5,.45)}
 .ig .orbit{position:absolute;left:50%;top:330px;width:900px;height:220px;margin-left:-450px;border:2px solid var(--or2);border-radius:50%;transform:rotate(-8deg);box-shadow:0 0 24px var(--or);opacity:.75}
 .ig .orbit.back{z-index:1}.ig .orbit.front{z-index:6;clip-path:inset(50% 0 0 0)}
 .ig .ip{position:absolute;left:50%;top:40px;width:250px;margin-left:-125px;z-index:5}
@@ -262,95 +245,51 @@ h1,h2,h3{line-height:1.25;font-weight:700;text-wrap:balance}
 .flt{background:#000}
 .flt{position:absolute;width:200px;border-radius:12px;overflow:hidden;box-shadow:0 30px 50px -20px rgba(0,0,0,.9);z-index:4;animation:bob 6s ease-in-out infinite}
 @keyframes bob{50%{translate:0 -12px}}
-</style>
-  <p class="sub">تصاميم السوشال ميديا <small>مطعم إليفيا</small></p>
-  <div class="fit" data-w="1000" data-h="640"><div class="stage"><div class="ig" id="igE"><div class="spark"></div><div class="sun"></div><div class="orbit back"></div><div class="orbit front"></div></div></div></div>
-
-
-  <p class="sub">أغلفة الريلز <small>أكاديمية شفرة</small></p>
-  <div class="swp" id="swpC" data-kind="img" data-items="r1,r2,r3"><div class="row"></div>
-    <button class="nb pv" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
-    <button class="nb nx" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
-    <div class="dots"></div>
-    <p class="hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>اسحب لترى بقية الأغلفة</p>
-  </div>
-
-<style>
-.car{width:1000px;height:640px;position:relative;border-radius:40px;overflow:hidden;background:radial-gradient(520px 320px at 50% 105%,rgba(255,106,26,.34),transparent 70%),linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px var(--line)}
+</style><style>
+.car{width:1000px;height:640px;position:relative;border-radius:40px;overflow:hidden;background:radial-gradient(520px 320px at 50% 105%,rgba(245,5,5,.34),transparent 70%),linear-gradient(160deg,#1D0C0E,#0E0607);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px var(--line)}
 .car .ip{position:absolute;left:50%;top:26px;width:270px;margin-left:-135px;z-index:5}
 .car .sl{position:absolute;width:170px;border-radius:12px;overflow:hidden;box-shadow:0 30px 44px -18px rgba(0,0,0,.95),0 0 0 1px rgba(255,255,255,.12);animation:bob 6s ease-in-out infinite}
 .car .sl img{width:100%;aspect-ratio:4/5;object-fit:cover}
-.car .sl b{position:absolute;top:6px;left:6px;background:rgba(13,12,11,.75);color:#fff;font-size:12px;border-radius:999px;padding:1px 8px;direction:ltr}
-</style>
-  <p class="sub">الكاروسيل <small>أكاديمية شفرة</small></p>
-  <div class="fit" data-w="1000" data-h="640"><div class="stage"><div class="car" data-set="a" data-n="6"></div></div></div>
-  <div class="fit" data-w="1000" data-h="640" style="margin-top:18px"><div class="stage"><div class="car" data-set="b" data-n="10"></div></div></div>
-
-<style>
+.car .sl b{position:absolute;top:6px;left:6px;background:rgba(10,5,6,.75);color:#fff;font-size:12px;border-radius:999px;padding:1px 8px;direction:ltr}
+</style><style>
 .swp{position:relative}
-.swp .row{display:flex;gap:clamp(10px,2vw,26px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:clamp(20px,3vw,40px) clamp(14px,3vw,40px) 0;border-radius:clamp(20px,3vw,40px);background:radial-gradient(600px 300px at 50% 100%,rgba(255,106,26,.28),transparent 70%),linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px var(--line);-webkit-mask-image:linear-gradient(to left,#000 82%,rgba(0,0,0,.25));mask-image:linear-gradient(to left,#000 82%,rgba(0,0,0,.25))}
+.swp .row{display:flex;gap:clamp(10px,2vw,26px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:clamp(20px,3vw,40px) clamp(14px,3vw,40px) 0;border-radius:clamp(20px,3vw,40px);background:radial-gradient(600px 300px at 50% 100%,rgba(245,5,5,.28),transparent 70%),linear-gradient(160deg,#1A0D0F,#110809);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px var(--line);-webkit-mask-image:linear-gradient(to left,#000 82%,rgba(0,0,0,.25));mask-image:linear-gradient(to left,#000 82%,rgba(0,0,0,.25))}
 .swp .row::-webkit-scrollbar{display:none}
 .slot{flex:none;width:clamp(150px,24vw,270px);scroll-snap-align:start;position:relative;height:clamp(330px,52vw,580px);display:flex;align-items:flex-end;justify-content:center}
-.slot .win{position:absolute;bottom:0;left:4%;right:4%;height:62%;border-radius:999px 999px 0 0;background:radial-gradient(200px 220px at 50% 35%,#FFC48A,#FF8A2A 45%,#E04E00 100%);box-shadow:0 0 70px 6px rgba(255,106,26,.4),inset 0 0 0 clamp(5px,.8vw,9px) rgba(22,8,0,.55),inset 0 0 0 clamp(6px,1vw,11px) rgba(255,190,130,.7)}
+.slot .win{position:absolute;bottom:0;left:4%;right:4%;height:62%;border-radius:999px 999px 0 0;background:radial-gradient(200px 220px at 50% 35%,#FF7066,#FF1F1F 45%,#B40000 100%);box-shadow:0 0 70px 6px rgba(245,5,5,.4),inset 0 0 0 clamp(5px,.8vw,9px) rgba(22,8,0,.55),inset 0 0 0 clamp(6px,1vw,11px) rgba(255,190,130,.7)}
 .slot .win::after{content:"";position:absolute;inset:0;border-radius:inherit;background:repeating-linear-gradient(90deg,transparent 0 22%,rgba(22,8,0,.25) 22% 23.5%)}
 .slot .ip{position:relative;z-index:2;width:78%;margin-bottom:6%;opacity:0;transform:translateY(45%) scale(.9);transition:transform 1s cubic-bezier(.2,.8,.2,1),opacity .7s}
 .slot.up .ip{opacity:1;transform:none}
-.swp .nb{position:absolute;top:44%;z-index:5;width:clamp(36px,4vw,50px);aspect-ratio:1;border-radius:50%;border:0;background:var(--og);color:#160800;display:grid;place-items:center;cursor:pointer;box-shadow:0 10px 26px -8px rgba(255,106,26,.9)}
+.swp .nb{position:absolute;top:44%;z-index:5;width:clamp(36px,4vw,50px);aspect-ratio:1;border-radius:50%;border:0;background:var(--og);color:#FFFFFF;display:grid;place-items:center;cursor:pointer;box-shadow:0 10px 26px -8px rgba(245,5,5,.9)}
 .swp .nb svg{width:50%}
 .swp .nb.nx{left:clamp(-6px,-1vw,-14px)}.swp .nb.pv{right:clamp(-6px,-1vw,-14px)}
 .swp .hint{display:flex;justify-content:center;align-items:center;gap:10px;color:var(--mute);font-size:clamp(12.5px,1.3vw,15px);margin-top:12px}
 .swp .hint svg{width:24px;animation:nudge 1.6s ease-in-out infinite}
 .swp .dots{display:flex;justify-content:center;gap:6px;margin-top:8px}.swp .dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.25);transition:.3s}.swp .dots i.on{width:24px;border-radius:8px;background:var(--or2)}
-.snd{position:absolute;bottom:8%;left:10%;z-index:4;width:34px;height:34px;border-radius:50%;border:0;background:rgba(13,12,11,.7);color:#fff;display:grid;place-items:center;cursor:pointer}
+.snd{position:absolute;bottom:8%;left:10%;z-index:4;width:34px;height:34px;border-radius:50%;border:0;background:rgba(10,5,6,.7);color:#fff;display:grid;place-items:center;cursor:pointer}
 .snd svg{width:16px;height:16px}
-</style>
-  <p class="sub">فيديوهات الموشن جرافيك <small>أكاديمية شفرة</small></p>
-  <div class="swp" id="swpV" data-kind="vid" data-items="1,2,3,4,5,6"><div class="row"></div>
-    <button class="nb pv" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
-    <button class="nb nx" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
-    <div class="dots"></div>
-    <p class="hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>اسحب لترى بقية الفيديوهات</p>
-  </div>
-
-<style>
-.trd{position:relative;width:1000px;height:680px;border-radius:36px;overflow:hidden;background:radial-gradient(520px 320px at 50% 105%,rgba(255,106,26,.32),transparent 70%),var(--glass);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px var(--line);display:flex;align-items:center;justify-content:center;gap:30px;direction:rtl}
+</style><style>
+.trd{position:relative;width:1000px;height:680px;border-radius:36px;overflow:hidden;background:radial-gradient(520px 320px at 50% 105%,rgba(245,5,5,.32),transparent 70%),var(--glass);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px var(--line);display:flex;align-items:center;justify-content:center;gap:30px;direction:rtl}
 .trd>svg.chart{position:absolute;inset:0;width:100%;height:100%;opacity:.22;pointer-events:none}
-.trd .pl2{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 28%,#FFB067,#C2470A 55%,#2a1206);opacity:.35;pointer-events:none}
+.trd .pl2{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 28%,#FF6A5E,#8E0000 55%,#240000);opacity:.35;pointer-events:none}
 .trd .ip{width:232px;z-index:2}
 .trd .ip.sm{width:212px}
-.trd .lb{position:absolute;top:-16px;left:50%;transform:translateX(-50%);z-index:4;background:rgba(13,12,11,.85);color:#F6F1EC;font-weight:700;font-size:15px;border-radius:999px;padding:4px 16px;border:1px solid rgba(255,255,255,.2);white-space:nowrap}
-.trd .lb.o{background:var(--og);color:#160800;border:0}
-.arw{width:64px;height:64px;border-radius:50%;background:var(--og);display:grid;place-items:center;box-shadow:0 0 40px -4px rgba(255,106,26,.8);flex:none;z-index:2}
-.arw svg{width:30px;height:30px;stroke:#160800}
+.trd .lb{position:absolute;top:-16px;left:50%;transform:translateX(-50%);z-index:4;background:rgba(10,5,6,.85);color:#F6F1EC;font-weight:700;font-size:15px;border-radius:999px;padding:4px 16px;border:1px solid rgba(255,255,255,.2);white-space:nowrap}
+.trd .lb.o{background:var(--og);color:#FFFFFF;border:0}
+.arw{width:64px;height:64px;border-radius:50%;background:var(--og);display:grid;place-items:center;box-shadow:0 0 40px -4px rgba(245,5,5,.8);flex:none;z-index:2}
+.arw svg{width:30px;height:30px;stroke:#FFFFFF}
 .trd .tg2{position:absolute;top:24px;left:50%;transform:translateX(-50%);display:flex;gap:8px;white-space:nowrap;z-index:3}
-.trd .tg2 span{background:rgba(13,12,11,.6);border:1px solid var(--line);color:#F6F1EC;font-weight:700;font-size:15px;border-radius:999px;padding:6px 16px}
-.trd .tg2 span.o{background:var(--og);color:#160800;border:0}
+.trd .tg2 span{background:rgba(10,5,6,.6);border:1px solid var(--line);color:#F6F1EC;font-weight:700;font-size:15px;border-radius:999px;padding:6px 16px}
+.trd .tg2 span.o{background:var(--og);color:#FFFFFF;border:0}
 .trd.l2{padding-top:56px}
-</style>
-  <p class="sub">محتوى التداول <small>تحويل فيديو مصوّر إلى موشن جرافيك</small></p>
-  <div class="fit" data-w="1000" data-h="680"><div class="stage"><div class="trd" data-chart>
-    <div class="ip"><span class="lb">قبل</span><div class="sc"><video class="tv" src="assets/trade/before.mp4" poster="assets/trade/b_poster.jpg" muted loop playsinline preload="none"></video><button class="snd" aria-label="الصوت"></button></div></div>
-    <div class="arw"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></div>
-    <div class="ip"><span class="lb o">بعد</span><div class="sc"><video class="tv" src="assets/trade/after.mp4" poster="assets/trade/a_poster.jpg" muted loop playsinline preload="none"></video><button class="snd" aria-label="الصوت"></button></div></div>
-    <div class="ip sm"><span class="lb">الغلاف</span><div class="sc"><img class="full" src="assets/trade/gold_cover.jpg" alt="غلاف ريل صناديق الذهب" loading="lazy"></div></div>
-  </div></div></div>
-
-  <p class="sub">محتوى التداول <small>ريل السيولة من الفكرة حتى النشر</small></p>
-  <div class="fit" data-w="1000" data-h="680"><div class="stage"><div class="trd l2" data-chart>
-    <div class="tg2"><span class="o">الفكرة</span><span>السكريبت</span><span>التعليق الصوتي</span><span>المونتاج</span><span>الغلاف</span></div>
-    <div class="ip sm"><span class="lb">الغلاف</span><div class="sc"><img class="full" src="assets/trade/liq_cover1.jpg" alt="غلاف ريل السيولة" loading="lazy"></div></div>
-    <div class="ip"><span class="lb o">الريل</span><div class="sc"><video class="tv" src="assets/trade/liq.mp4" poster="assets/trade/l_poster.jpg" muted loop playsinline preload="none"></video><button class="snd" aria-label="الصوت"></button></div></div>
-    <div class="ip sm"><span class="lb">غلاف بديل</span><div class="sc"><img class="full" src="assets/trade/liq_cover2.jpg" alt="غلاف بديل لريل السيولة" loading="lazy"></div></div>
-  </div></div></div>
-
-<style>
+</style><style>
 .lps{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(8px,1.6vw,18px)}
-.browser{border-radius:clamp(12px,1.6vw,20px);overflow:hidden;background:#fff;box-shadow:0 30px 60px -30px #000,0 0 0 1px rgba(255,106,26,.25)}
+.browser{border-radius:clamp(12px,1.6vw,20px);overflow:hidden;background:#fff;box-shadow:0 30px 60px -30px #000,0 0 0 1px rgba(245,5,5,.25)}
 .browser .bar{display:flex;gap:6px;align-items:center;padding:clamp(7px,1vw,11px) 12px;background:#EEE9EA;direction:ltr}
 .browser .bar i{width:clamp(7px,.9vw,10px);aspect-ratio:1;border-radius:50%;background:#FF5F57}.browser .bar i:nth-child(2){background:#FEBC2E}.browser .bar i:nth-child(3){background:#28C840}
 .browser .bar span{margin-left:10px;font-size:clamp(10px,1.1vw,12.5px);color:#555;font-weight:700;direction:rtl}
 .browser .scr{height:clamp(240px,40vw,480px);overflow-y:auto}
-.books{position:relative;overflow:hidden;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,2vw,26px);border-radius:clamp(20px,3vw,36px);padding:clamp(24px,4vw,50px) clamp(10px,2vw,24px);background:radial-gradient(600px 300px at 50% 100%,rgba(255,106,26,.26),transparent 70%),var(--glass);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px var(--line)}
+.books{position:relative;overflow:hidden;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,2vw,26px);border-radius:clamp(20px,3vw,36px);padding:clamp(24px,4vw,50px) clamp(10px,2vw,24px);background:radial-gradient(600px 300px at 50% 100%,rgba(245,5,5,.26),transparent 70%),var(--glass);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px var(--line)}
 .books>svg.deco{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.5}
 .bookwrap{position:relative;display:grid;gap:14px;justify-items:center;padding:10px 0}
 .bcap{font-weight:700;font-size:clamp(11px,1.3vw,15px);color:var(--mute);text-align:center}
@@ -368,86 +307,92 @@ h1,h2,h3{line-height:1.25;font-weight:700;text-wrap:balance}
 .fbk .fc.b::after{background:linear-gradient(to right,rgba(0,0,0,.28),rgba(0,0,0,.06) 6%,transparent 14%)}
 .fbk .lf:first-child .fc:not(.b){border-radius:8px 2px 2px 8px;box-shadow:0 18px 30px -12px rgba(0,0,0,.7)}
 .fbk .base .fc{-webkit-backface-visibility:visible;backface-visibility:visible;box-shadow:0 18px 30px -12px rgba(0,0,0,.6)}
-</style>
-  <p class="sub">صفحات الهبوط</p>
-  <div class="lps">
-    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>أكاديمية شفرة</span></div><div class="scr"><img src="assets/shefra/site.jpg" alt="صفحة هبوط أكاديمية شفرة" loading="lazy"></div></div>
-    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>مودة</span></div><div class="scr"><img src="assets/mawadda_site.jpg" alt="صفحة هبوط مودة" loading="lazy"></div></div>
-  </div>
-
-  <p class="sub">المنتجات الرقمية <small>كتب PDF</small></p>
-  <div class="books">
-    <svg class="deco" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true">
-      <ellipse cx="500" cy="380" rx="470" ry="70" fill="none" stroke="#FF9A3D" stroke-width="1.5" opacity=".6" transform="rotate(-4 500 380)"/>
-      <ellipse cx="160" cy="60" rx="140" ry="30" fill="none" stroke="#FF9A3D" stroke-width="1.2" opacity=".5" transform="rotate(-14 160 60)"/>
-      <ellipse cx="860" cy="70" rx="120" ry="26" fill="none" stroke="#FF9A3D" stroke-width="1.2" opacity=".5" transform="rotate(12 860 70)"/>
-      <g fill="rgba(255,255,255,.06)" stroke="rgba(255,154,61,.55)" stroke-width="1.5">
-        <path d="M60 150h44l16 16v58H60z" transform="rotate(-14 90 190)"/><path d="M930 230h40l14 14v52h-54z" transform="rotate(12 950 270)"/><path d="M470 20h34l12 12v44h-46z" transform="rotate(-8 490 50)"/><path d="M300 330h30l10 10v36h-40z" transform="rotate(10 320 350)"/><path d="M700 320h30l10 10v36h-40z" transform="rotate(-10 720 340)"/>
-      </g>
-      <g fill="#FF9A3D"><circle cx="240" cy="40" r="3"/><circle cx="760" cy="30" r="2.5"/><circle cx="40" cy="330" r="3"/><circle cx="960" cy="150" r="2.5"/><circle cx="620" cy="70" r="2"/></g>
-    </svg>
-    <div class="bookwrap"><div class="fbk" data-p="sf" data-n="11"></div><p class="bcap">دليل شفرة المجاني</p></div>
-    <div class="bookwrap"><div class="fbk" data-p="safe" data-n="11"></div><p class="bcap">علاقة آمنة في 30 يوم · مودة</p></div>
-    <div class="bookwrap"><div class="fbk" data-p="bk" data-n="11"></div><p class="bcap">بنك المواقف الطارئة · مودة</p></div>
-  </div>
-
-<style>
-.crs{width:1000px;height:620px;position:relative;border-radius:40px;overflow:hidden;background:radial-gradient(600px 320px at 50% 105%,rgba(255,106,26,.34),transparent 70%),linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px var(--line)}
+</style><style>
+.crs{width:1000px;height:620px;position:relative;border-radius:40px;overflow:hidden;background:radial-gradient(600px 320px at 50% 105%,rgba(245,5,5,.34),transparent 70%),linear-gradient(160deg,#1D0C0E,#0E0607);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px var(--line)}
 .lap{position:absolute;left:40px;top:60px;width:620px}
 .lap .lid{border-radius:22px 22px 8px 8px;padding:14px;background:linear-gradient(160deg,#3a3a3a,#141414);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.14),0 40px 60px -30px #000}
 .lap .lid video{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#000}
 .lap .base{height:18px;margin:0 -50px;border-radius:0 0 22px 22px;background:linear-gradient(#cfcfcf,#8a8a8a);box-shadow:0 20px 30px -14px #000}
 .lap .base::before{content:"";display:block;width:120px;height:7px;margin:0 auto;border-radius:0 0 8px 8px;background:#9c9c9c}
 .crs .eps{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);display:flex;gap:8px;direction:rtl}
-.crs .eps span{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-weight:700;font-size:15px;background:rgba(255,255,255,.06);color:#8C8681;box-shadow:inset 0 0 0 1px var(--line)}
-.crs .eps span.on{background:var(--og);color:#160800;box-shadow:0 10px 24px -10px var(--or)}
-.crs .cv{position:absolute;right:46px;top:70px;width:270px;border-radius:14px;overflow:hidden;box-shadow:0 30px 50px -20px #000,0 0 0 2px rgba(255,154,61,.8);transform:rotate(6deg);z-index:3}
+.crs .eps span{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-weight:700;font-size:15px;background:#1A0D0F;color:#9A8A8C;box-shadow:inset 0 0 0 1px var(--line)}
+.crs .eps span.on{background:var(--og);color:#FFFFFF;box-shadow:0 10px 24px -10px var(--or)}
+.crs .cv{position:absolute;right:46px;top:70px;width:270px;border-radius:14px;overflow:hidden;box-shadow:0 30px 50px -20px #000,0 0 0 2px rgba(255,59,48,.8);transform:rotate(6deg);z-index:3}
 .crs .cv img{width:100%}
-.crs .cv b{position:absolute;top:8px;right:8px;background:var(--og);color:#160800;font-size:13px;border-radius:999px;padding:2px 12px}
+.crs .cv b{position:absolute;top:8px;right:8px;background:var(--og);color:#FFFFFF;font-size:13px;border-radius:999px;padding:2px 12px}
 .crs .tt{position:absolute;right:46px;top:290px;z-index:3;display:grid;gap:8px;justify-items:start}
-.crs .tt span{background:rgba(13,12,11,.75);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-weight:700;font-size:15px}
-.crs .tt span.o{background:var(--og);color:#160800;border:0}
-</style>
-  <p class="sub">الدورات الرقمية <small>أكاديمية شفرة</small></p>
-  <div class="fit" data-w="1000" data-h="620"><div class="stage"><div class="crs"><div class="spark"></div>
-    <div class="lap"><div class="lid"><video src="assets/course/ep1.mp4" poster="assets/course/ep1_cover.jpg" controls playsinline preload="none"></video></div><div class="base"></div></div>
-    <div class="cv"><b>الغلاف</b><img src="assets/course/ep1_cover.jpg" alt="غلاف الحلقة الأولى" loading="lazy"></div>
-    <div class="tt"><span class="o">الحلقة 1 من 11</span><span>دورة صناعة وبناء المنتج الرقمي</span><span>تصميم وموشن وتعليق صوتي</span></div>
-    <div class="eps"><span class="on">1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span></div>
-  </div></div></div>
-
-<style>
-.cvs{width:1000px;height:540px;position:relative;border-radius:40px;overflow:hidden;background:radial-gradient(520px 300px at 50% 100%,rgba(255,106,26,.45),transparent 70%),linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px var(--line)}
-.cvs .sun{position:absolute;left:50%;bottom:-160px;width:300px;height:300px;margin-left:-150px;border-radius:50%;background:var(--og);box-shadow:0 0 120px 30px rgba(255,106,26,.45)}
+.crs .tt span{background:rgba(10,5,6,.75);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-weight:700;font-size:15px}
+.crs .tt span.o{background:var(--og);color:#FFFFFF;border:0}
+</style><style>
+.cvs{width:1000px;height:540px;position:relative;border-radius:40px;overflow:hidden;background:radial-gradient(520px 300px at 50% 100%,rgba(245,5,5,.45),transparent 70%),linear-gradient(160deg,#1D0C0E,#0E0607);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px var(--line)}
+.cvs .sun{position:absolute;left:50%;bottom:-160px;width:300px;height:300px;margin-left:-150px;border-radius:50%;background:var(--og);box-shadow:0 0 120px 30px rgba(245,5,5,.45)}
 .cvs .ring{position:absolute;left:50%;bottom:20px;width:820px;height:190px;margin-left:-410px;border:2px solid var(--or2);border-radius:50%;transform:rotate(-6deg);box-shadow:0 0 22px var(--or);opacity:.65}
 .bkc{position:absolute;top:var(--t);left:var(--l);width:180px;aspect-ratio:1/1.414;transform:rotate(var(--a));transition:transform .4s cubic-bezier(.2,.8,.2,1);z-index:var(--z)}
 .bkc:hover{transform:rotate(0deg) translateY(-22px) scale(1.06);z-index:9}
 .bkc img{width:100%;height:100%;object-fit:cover;border-radius:8px 4px 4px 8px;box-shadow:-6px 0 0 -1px #F2EEE6,-9px 1px 0 -2px #D9D3C8,-12px 2px 0 -3px #C9C2B6,0 40px 50px -20px rgba(0,0,0,.95)}
 .bkc::after{content:"";position:absolute;inset:0;border-radius:8px 4px 4px 8px;pointer-events:none;background:linear-gradient(to left,rgba(0,0,0,.35) 0,rgba(255,255,255,.25) 2%,rgba(0,0,0,.18) 4%,transparent 10%),linear-gradient(120deg,rgba(255,255,255,.18),transparent 40%)}
-</style>
-  <p class="sub">أغلفة الكتب الرقمية <small>أكاديمية شفرة</small></p>
-  <div class="fit" data-w="1000" data-h="540"><div class="stage"><div class="cvs"><div class="spark"></div><div class="ring"></div><div class="sun"></div>
-    <div class="bkc" style="--l:60px;--t:150px;--a:-14deg;--z:1"><img src="assets/covers/c1.jpg" alt="غلاف: ابنِ محتوى يحوّل المتابع لمشترٍ"></div>
-    <div class="bkc" style="--l:240px;--t:95px;--a:-7deg;--z:2"><img src="assets/covers/c2.jpg" alt="غلاف: ابنِ هوية تجارية تُهاب"></div>
-    <div class="bkc" style="--l:410px;--t:70px;--a:0deg;--z:3"><img src="assets/covers/c4.jpg" alt="غلاف: شفرة المنتجات الرقمية"></div>
-    <div class="bkc" style="--l:580px;--t:95px;--a:7deg;--z:2"><img src="assets/covers/c3.jpg" alt="غلاف: سعّر منتجك الرقمي بثقة"></div>
-    <div class="bkc" style="--l:760px;--t:150px;--a:14deg;--z:1"><img src="assets/covers/c5.jpg" alt="غلاف: صناعة كتب رقمية تبيع"></div>
-  </div></div></div>
-
-  <p style="margin-top:22px"><a href="shefra.html" style="color:var(--or2);font-weight:700">استعرض دراسة حالة أكاديمية شفرة كاملة ←</a></p>
+</style><style>
+.fhint{color:var(--mute);margin:-8px 0 26px}
+.folders{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(30px,4vw,52px) clamp(12px,1.8vw,22px);padding-top:26px}
+@media(max-width:960px){.folders{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.folders{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fd{position:relative;aspect-ratio:1/.82;border:0;background:none;padding:0;cursor:pointer;color:var(--ink);font:inherit;perspective:700px;-webkit-tap-highlight-color:transparent}
+.fd>span{position:absolute;display:block}
+.fd .back{inset:8% 0 0;border-radius:6% 16% 10% 10%/8% 20% 12% 12%;background:linear-gradient(160deg,#3A1014,#1C080A);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 26px 34px -20px #000}
+.fd .back::before{content:"";position:absolute;bottom:calc(100% - 2px);right:0;width:44%;height:11%;border-radius:14px 14px 0 0;background:#3A1014}
+.fd .peek{width:46%;height:66%;top:0;border-radius:9px;overflow:hidden;background:#fff;box-shadow:0 10px 20px -8px rgba(0,0,0,.8);transition:transform .45s cubic-bezier(.2,.9,.2,1.2)}
+.peek img{width:100%;height:100%;object-fit:cover;object-position:top}
+.fd .p0{right:7%;transform:rotate(9deg)}.fd .p2{left:7%;transform:rotate(-9deg)}.fd .p1{left:27%;top:-4%;z-index:1}
+.fd .front{left:0;right:0;bottom:0;height:60%;z-index:2;border-radius:14px;display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:2px;transform-origin:bottom;transition:transform .45s cubic-bezier(.2,.9,.2,1.1);background:linear-gradient(165deg,rgba(70,120,152,.55),rgba(10,32,48,.88));-webkit-backdrop-filter:blur(9px) saturate(1.3);backdrop-filter:blur(9px) saturate(1.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.34),inset 0 0 0 1px rgba(255,255,255,.08),0 -8px 20px -12px rgba(0,0,0,.7)}
+.fd .front b{font-size:clamp(14px,1.55vw,19px);line-height:1.4}
+.fd .front small{font-size:clamp(11px,1.1vw,13px);color:#BDB1B2}
+.fd .front i{width:26px;height:3px;border-radius:3px;background:var(--or);margin-top:6px;box-shadow:0 0 10px var(--or);transition:width .3s}
+.fd:hover .p0,.fd:focus-visible .p0,.fd.go .p0{transform:translate(8%,-18%) rotate(15deg)}
+.fd:hover .p2,.fd:focus-visible .p2,.fd.go .p2{transform:translate(-8%,-18%) rotate(-15deg)}
+.fd:hover .p1,.fd:focus-visible .p1,.fd.go .p1{transform:translateY(-24%)}
+.fd:hover .front,.fd:focus-visible .front,.fd.go .front{transform:rotateX(-24deg)}
+.fd:hover i{width:46px}
+.fd:focus-visible{outline:2px solid var(--or2);outline-offset:8px;border-radius:14px}
+.win-d{width:min(1100px,calc(100% - 20px));max-height:92vh;max-height:92dvh;padding:0;border:0;border-radius:26px;background:#0E0708;color:var(--ink);box-shadow:0 0 0 1px rgba(255,255,255,.2),0 40px 100px #000;overflow:auto;overscroll-behavior:contain}
+.win-d::backdrop{background:rgba(2,7,12,.82);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.win-d[open]{animation:pop .4s cubic-bezier(.2,.9,.2,1)}
+@keyframes pop{from{opacity:0;transform:translateY(40px) scale(.9)}}
+.dh{position:sticky;top:0;z-index:30;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 20px;background:rgba(7,19,29,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.dh h3{font-size:clamp(18px,2.4vw,26px)}.dh small{font-size:.6em;color:var(--mute);font-weight:400}
+.x{width:40px;height:40px;flex:none;border-radius:50%;border:0;background:var(--og);color:#FFFFFF;font-size:18px;cursor:pointer}
+.db{padding:clamp(14px,2.4vw,28px)}
+.db h4{margin:22px 0 12px;font-size:19px;color:var(--or2)}.db h4:first-child{margin-top:0}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;align-items:start}
+.gal.wide{grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr))}
+@media(max-width:620px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.gal.wide{grid-template-columns:minmax(0,1fr)}}
+.gal figure{margin:0;display:grid;gap:6px;animation:rise .5s both}
+.gal figure:nth-child(2){animation-delay:.06s}.gal figure:nth-child(3){animation-delay:.12s}.gal figure:nth-child(n+4){animation-delay:.18s}
+@keyframes rise{from{opacity:0;transform:translateY(30px) scale(.94)}}
+.gal .zm{display:block;width:100%;padding:0;border:0;border-radius:14px;overflow:hidden;background:#140A0B;cursor:zoom-in}
+.gal .zm img{width:100%;height:100%;object-fit:cover}
+.gal video{width:100%;border-radius:14px;background:#000;object-fit:cover}
+.gal figcaption{text-align:center;font-size:13px;color:var(--mute)}
+.lb-d{padding:0;border:0;background:none;max-width:96vw;max-height:94vh;overflow:visible}
+.lb-d::backdrop{background:rgba(1,4,8,.94)}
+.lb-d img{max-width:94vw;max-height:90vh;max-height:90dvh;border-radius:12px}
+.lb-d .x{position:fixed;top:12px;left:12px}
+.case{margin-top:24px}.case a{color:var(--or2);font-weight:700}
+body:has(dialog[open]){overflow:hidden}
+h1,h2,.hb .n1,.hb .n2,.fd .front b,.dh h3{-webkit-text-stroke:.008em currentColor}
+</style><p class="fhint">اضغط على أي مجلد لتفتحه</p><div class="folders"><button class="fd" data-open="d-reels" aria-haspopup="dialog"><span class="back"></span><span class="peek p0"><img src="assets/shefra/p1.jpg" alt="" loading="lazy"></span><span class="peek p1"><img src="assets/trade/a_poster.jpg" alt="" loading="lazy"></span><span class="peek p2"><img src="assets/trade/l_poster.jpg" alt="" loading="lazy"></span><span class="front"><b>الريلز والموشن</b><small>9 فيديوهات</small><i></i></span></button><button class="fd" data-open="d-car" aria-haspopup="dialog"><span class="back"></span><span class="peek p0"><img src="assets/shefra/a1.jpg" alt="" loading="lazy"></span><span class="peek p1"><img src="assets/shefra/b1.jpg" alt="" loading="lazy"></span><span class="peek p2"><img src="assets/shefra/a2.jpg" alt="" loading="lazy"></span><span class="front"><b>الكاروسيل</b><small>16 شريحة</small><i></i></span></button><button class="fd" data-open="d-rc" aria-haspopup="dialog"><span class="back"></span><span class="peek p0"><img src="assets/shefra/r1.jpg" alt="" loading="lazy"></span><span class="peek p1"><img src="assets/shefra/r2.jpg" alt="" loading="lazy"></span><span class="peek p2"><img src="assets/shefra/r3.jpg" alt="" loading="lazy"></span><span class="front"><b>أغلفة الريلز</b><small>3 أغلفة</small><i></i></span></button><button class="fd" data-open="d-soc" aria-haspopup="dialog"><span class="back"></span><span class="peek p0"><img src="assets/elivia2.jpg" alt="" loading="lazy"></span><span class="peek p1"><img src="assets/elivia1.jpg" alt="" loading="lazy"></span><span class="peek p2"><img src="assets/elivia3.jpg" alt="" loading="lazy"></span><span class="front"><b>تصاميم السوشال</b><small>مطعم إليفيا</small><i></i></span></button><button class="fd" data-open="d-id" aria-haspopup="dialog"><span class="back"></span><span class="peek p0 land"><img src="assets/guide/p6.jpg" alt="" loading="lazy"></span><span class="peek p1 land"><img src="assets/guide/p1.jpg" alt="" loading="lazy"></span><span class="peek p2 land"><img src="assets/guide/p3.jpg" alt="" loading="lazy"></span><span class="front"><b>الهوية البصرية</b><small>أكاديمية شفرة</small><i></i></span></button><button class="fd" data-open="d-menu" aria-haspopup="dialog"><span class="back"></span><span class="peek p0"><img src="assets/fb/mn2.jpg" alt="" loading="lazy"></span><span class="peek p1"><img src="assets/menu_mock.jpg" alt="" loading="lazy"></span><span class="peek p2"><img src="assets/fb/mn3.jpg" alt="" loading="lazy"></span><span class="front"><b>قائمة الطعام</b><small>مطعم إليفيا</small><i></i></span></button><button class="fd" data-open="d-lp" aria-haspopup="dialog"><span class="back"></span><span class="peek p0"><img src="assets/shefra/site.jpg" alt="" loading="lazy"></span><span class="peek p1"><img src="assets/mawadda_site.jpg" alt="" loading="lazy"></span><span class="peek p2"><img src="assets/shefra/site.jpg" alt="" loading="lazy"></span><span class="front"><b>صفحات الهبوط</b><small>صفحتان</small><i></i></span></button><button class="fd" data-open="d-pdf" aria-haspopup="dialog"><span class="back"></span><span class="peek p0"><img src="assets/fb/sf1.jpg" alt="" loading="lazy"></span><span class="peek p1"><img src="assets/fb/safe1.jpg" alt="" loading="lazy"></span><span class="peek p2"><img src="assets/fb/bk1.jpg" alt="" loading="lazy"></span><span class="front"><b>المنتجات الرقمية</b><small>3 كتب PDF</small><i></i></span></button><button class="fd" data-open="d-crs" aria-haspopup="dialog"><span class="back"></span><span class="peek p0"><img src="assets/course/ep1_cover.jpg" alt="" loading="lazy"></span><span class="peek p1"><img src="assets/course/ep1_cover.jpg" alt="" loading="lazy"></span><span class="peek p2"><img src="assets/course/ep1_cover.jpg" alt="" loading="lazy"></span><span class="front"><b>الدورات الرقمية</b><small>أكاديمية شفرة</small><i></i></span></button><button class="fd" data-open="d-bk" aria-haspopup="dialog"><span class="back"></span><span class="peek p0"><img src="assets/covers/c2.jpg" alt="" loading="lazy"></span><span class="peek p1"><img src="assets/covers/c4.jpg" alt="" loading="lazy"></span><span class="peek p2"><img src="assets/covers/c3.jpg" alt="" loading="lazy"></span><span class="front"><b>أغلفة الكتب</b><small>5 أغلفة</small><i></i></span></button></div>
 </section>
 
 <style>
 .tools{border-radius:clamp(20px,3vw,36px);padding:clamp(16px,2.6vw,30px);display:grid;gap:16px}
 .tg{display:flex;flex-wrap:wrap;gap:8px}
-.tg span{padding:7px 15px;border-radius:999px;font-size:clamp(12.5px,1.3vw,15px);font-weight:700;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px var(--line)}
-.tg span.dev{background:rgba(255,255,255,.05);color:#8C8681;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
-.tg span.on{background:var(--og);color:#160800;box-shadow:0 10px 22px -12px rgba(255,106,26,.9)}
+.tg span{padding:7px 15px;border-radius:999px;font-size:clamp(12.5px,1.3vw,15px);font-weight:700;background:#1A0D0F;box-shadow:inset 0 0 0 1px var(--line)}
+.tg span.dev{background:#140A0B;color:#9A8A8C;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.tg span.on{background:var(--og);color:#FFFFFF;box-shadow:0 10px 22px -12px rgba(245,5,5,.9)}
 .tools h3{font-size:clamp(14px,1.5vw,17px);color:var(--mute)}
-.cta{position:relative;overflow:hidden;margin-top:clamp(40px,6vw,70px);border-radius:clamp(24px,3.4vw,40px);padding:clamp(26px,5vw,60px);background:radial-gradient(500px 360px at 12% 0%,#FFC48A,transparent 70%),var(--og);color:#160800;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center}
+.cta{position:relative;overflow:hidden;margin-top:clamp(40px,6vw,70px);border-radius:clamp(24px,3.4vw,40px);padding:clamp(26px,5vw,60px);background:radial-gradient(500px 360px at 12% 0%,#FF7066,transparent 70%),var(--og);color:#FFFFFF;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center}
 .cta::before{content:"";position:absolute;width:480px;height:160px;border:2px solid rgba(255,255,255,.55);border-radius:50%;left:-60px;bottom:-40px;transform:rotate(-12deg)}
 .cta h2{position:relative;font-size:clamp(26px,4.4vw,54px)}
-.cta p{position:relative;margin-top:8px;font-size:clamp(14px,1.5vw,17px);color:#3A1600}
+.cta p{position:relative;margin-top:8px;font-size:clamp(14px,1.5vw,17px);color:#FFE4E2}
 .num{direction:ltr;unicode-bidi:isolate;font-weight:700}
 @media(max-width:620px){.cta{grid-template-columns:minmax(0,1fr)}}
 footer{padding:30px 0 40px;color:var(--mute);font-size:14px}
@@ -455,41 +400,153 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </style>
 <section class="sec wrap" id="tools">
   <h2 class="st">الأدوات</h2>
-  <div class="tools glass">
-    <h3>التصميم والذكاء الاصطناعي</h3>
-    <div class="tg"><span class="on">Claude</span><span class="on">Canva</span><span class="on">ChatGPT</span><span class="on">Gemini</span><span class="on">Excel</span><span class="on">Word</span><span class="on">PowerPoint</span></div>
-    <h3>الصوت والفيديو</h3>
-    <div class="tg"><span class="on">CapCut</span><span class="on">ElevenLabs</span><span class="on">AI Studio</span></div>
-    <h3>مبتدئة في برامج Adobe</h3>
-    <div class="tg"><span class="dev">Photoshop</span><span class="dev">Illustrator</span></div>
-  </div>
-  <div class="cta">
-    <div><h2>لديك مشروع؟</h2><p>راسلني عبر واتساب على الرقم <span class="num">+213 780 32 33 84</span></p></div>
-    <a class="wa wa--lg" href="https://wa.me/213780323384"><span>راسلني عبر واتساب</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg></i></a>
+  <ul class="tl" dir="ltr"><li>Canva</li><li>Premiere Pro</li><li>CapCut</li><li>Claude</li><li>ChatGPT</li><li>Gemini</li><li>AI Studio</li><li>ElevenLabs</li><li>Convo</li><li>Word</li><li>Excel</li><li>PowerPoint</li></ul>
+  <div class="end">
+    <span class="sun" aria-hidden="true"></span><span class="orb" aria-hidden="true"></span>
+    <p>لديك فكرة؟</p>
+    <h2>لديك مشروع<b>؟</b></h2>
+    <a href="https://wa.me/213780323384" class="go"><span>راسلني على واتساب<small dir="ltr">+213 780 32 33 84</small></span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 7L7 17M7 8v9h9"/></svg></i></a>
   </div>
 </section>
+<dialog class="win-d" id="d-reels" aria-label="الريلز والموشن"><div class="dh"><h3>الريلز والموشن <small>9 فيديوهات</small></h3><button class="x" aria-label="إغلاق">✕</button></div><div class="db"><h4>موشن جرافيك · أكاديمية شفرة</h4><div class="gal tall"><figure><button class="rl-c" style="aspect-ratio:9/16" data-v="assets/shefra/v1.mp4" data-p="assets/shefra/p1.jpg" aria-label="تشغيل ريل 1"><img src="assets/shefra/p1.jpg" alt="" loading="lazy"><span class="pp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span class="nm">ريل 1</span></button></figure><figure><button class="rl-c" style="aspect-ratio:9/16" data-v="assets/shefra/v2.mp4" data-p="assets/shefra/p2.jpg" aria-label="تشغيل ريل 2"><img src="assets/shefra/p2.jpg" alt="" loading="lazy"><span class="pp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span class="nm">ريل 2</span></button></figure><figure><button class="rl-c" style="aspect-ratio:9/16" data-v="assets/shefra/v3.mp4" data-p="assets/shefra/p3.jpg" aria-label="تشغيل ريل 3"><img src="assets/shefra/p3.jpg" alt="" loading="lazy"><span class="pp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span class="nm">ريل 3</span></button></figure><figure><button class="rl-c" style="aspect-ratio:9/16" data-v="assets/shefra/v4.mp4" data-p="assets/shefra/p4.jpg" aria-label="تشغيل ريل 4"><img src="assets/shefra/p4.jpg" alt="" loading="lazy"><span class="pp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span class="nm">ريل 4</span></button></figure><figure><button class="rl-c" style="aspect-ratio:9/16" data-v="assets/shefra/v5.mp4" data-p="assets/shefra/p5.jpg" aria-label="تشغيل ريل 5"><img src="assets/shefra/p5.jpg" alt="" loading="lazy"><span class="pp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span class="nm">ريل 5</span></button></figure><figure><button class="rl-c" style="aspect-ratio:9/16" data-v="assets/shefra/v6.mp4" data-p="assets/shefra/p6.jpg" aria-label="تشغيل ريل 6"><img src="assets/shefra/p6.jpg" alt="" loading="lazy"><span class="pp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span class="nm">ريل 6</span></button></figure></div><h4>محتوى التداول · قبل وبعد</h4><div class="gal tall"><figure><button class="rl-c" style="aspect-ratio:9/16" data-v="assets/trade/before.mp4" data-p="assets/trade/b_poster.jpg" aria-label="تشغيل قبل"><img src="assets/trade/b_poster.jpg" alt="" loading="lazy"><span class="pp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span class="nm">قبل</span></button></figure><figure><button class="rl-c" style="aspect-ratio:9/16" data-v="assets/trade/after.mp4" data-p="assets/trade/a_poster.jpg" aria-label="تشغيل بعد"><img src="assets/trade/a_poster.jpg" alt="" loading="lazy"><span class="pp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span class="nm">بعد</span></button></figure><figure><button class="zm" style="aspect-ratio:9/16"><img src="assets/trade/gold_cover.jpg" alt="غلاف ريل صناديق الذهب" loading="lazy"></button><figcaption>الغلاف</figcaption></figure></div><h4>ريل السيولة · من الفكرة حتى النشر</h4><div class="gal tall"><figure><button class="rl-c" style="aspect-ratio:9/16" data-v="assets/trade/liq.mp4" data-p="assets/trade/l_poster.jpg" aria-label="تشغيل الريل"><img src="assets/trade/l_poster.jpg" alt="" loading="lazy"><span class="pp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span class="nm">الريل</span></button></figure><figure><button class="zm" style="aspect-ratio:9/16"><img src="assets/trade/liq_cover1.jpg" alt="غلاف ريل السيولة" loading="lazy"></button><figcaption>الغلاف</figcaption></figure><figure><button class="zm" style="aspect-ratio:9/16"><img src="assets/trade/liq_cover2.jpg" alt="غلاف بديل" loading="lazy"></button><figcaption>غلاف بديل</figcaption></figure></div><p class="case"><a href="shefra.html">دراسة حالة أكاديمية شفرة كاملة ←</a></p></div></dialog><dialog class="win-d" id="d-car" aria-label="الكاروسيل"><div class="dh"><h3>الكاروسيل <small>16 شريحة</small></h3><button class="x" aria-label="إغلاق">✕</button></div><div class="db"><h4>الكاروسيل الأول</h4><div class="gal "><figure><button class="zm" style="aspect-ratio:4/5"><img src="assets/shefra/a1.jpg" alt="شريحة 1" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:4/5"><img src="assets/shefra/a2.jpg" alt="شريحة 2" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:4/5"><img src="assets/shefra/a3.jpg" alt="شريحة 3" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:4/5"><img src="assets/shefra/a4.jpg" alt="شريحة 4" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:4/5"><img src="assets/shefra/a5.jpg" alt="شريحة 5" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:4/5"><img src="assets/shefra/a6.jpg" alt="شريحة 6" loading="lazy"></button></figure></div><h4>الكاروسيل الثاني</h4><div class="gal "><figure><button class="zm" style="aspect-ratio:4/5"><img src="assets/shefra/b1.jpg" alt="شريحة 1" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:4/5"><img src="assets/shefra/b2.jpg" alt="شريحة 2" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:4/5"><img src="assets/shefra/b3.jpg" alt="شريحة 3" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:4/5"><img src="assets/shefra/b4.jpg" alt="شريحة 4" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:4/5"><img src="assets/shefra/b5.jpg" alt="شريحة 5" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:4/5"><img src="assets/shefra/b6.jpg" alt="شريحة 6" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:4/5"><img src="assets/shefra/b7.jpg" alt="شريحة 7" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:4/5"><img src="assets/shefra/b8.jpg" alt="شريحة 8" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:4/5"><img src="assets/shefra/b9.jpg" alt="شريحة 9" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:4/5"><img src="assets/shefra/b10.jpg" alt="شريحة 10" loading="lazy"></button></figure></div></div></dialog><dialog class="win-d" id="d-rc" aria-label="أغلفة الريلز"><div class="dh"><h3>أغلفة الريلز <small>3 أغلفة</small></h3><button class="x" aria-label="إغلاق">✕</button></div><div class="db"><div class="gal tall"><figure><button class="zm" style="aspect-ratio:9/16"><img src="assets/shefra/r1.jpg" alt="غلاف ريل 1" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:9/16"><img src="assets/shefra/r2.jpg" alt="غلاف ريل 2" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:9/16"><img src="assets/shefra/r3.jpg" alt="غلاف ريل 3" loading="lazy"></button></figure></div></div></dialog><dialog class="win-d" id="d-soc" aria-label="تصاميم السوشال"><div class="dh"><h3>تصاميم السوشال <small>مطعم إليفيا</small></h3><button class="x" aria-label="إغلاق">✕</button></div><div class="db"><div class="gal "><figure><button class="zm" style="aspect-ratio:4/5"><img src="assets/elivia1.jpg" alt="منشور إليفيا" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:4/5"><img src="assets/elivia2.jpg" alt="منشور إليفيا" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:4/5"><img src="assets/elivia3.jpg" alt="منشور إليفيا" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:4/5"><img src="assets/elivia4.jpg" alt="منشور إليفيا" loading="lazy"></button></figure></div></div></dialog><dialog class="win-d" id="d-id" aria-label="الهوية البصرية"><div class="dh"><h3>الهوية البصرية <small>دليل أكاديمية شفرة</small></h3><button class="x" aria-label="إغلاق">✕</button></div><div class="db"><p class="dl"><a href="assets/guide/shefra-brand-guidelines.pdf" download>تحميل الدليل PDF · 11 صفحة</a></p><div class="guide"><figure><button class="zm"><img src="assets/guide/p1.jpg" alt="دليل هوية شفرة، صفحة 1" loading="lazy"></button></figure><figure><button class="zm"><img src="assets/guide/p2.jpg" alt="دليل هوية شفرة، صفحة 2" loading="lazy"></button></figure><figure><button class="zm"><img src="assets/guide/p3.jpg" alt="دليل هوية شفرة، صفحة 3" loading="lazy"></button></figure><figure><button class="zm"><img src="assets/guide/p4.jpg" alt="دليل هوية شفرة، صفحة 4" loading="lazy"></button></figure><figure><button class="zm"><img src="assets/guide/p5.jpg" alt="دليل هوية شفرة، صفحة 5" loading="lazy"></button></figure><figure><button class="zm"><img src="assets/guide/p6.jpg" alt="دليل هوية شفرة، صفحة 6" loading="lazy"></button></figure><figure><button class="zm"><img src="assets/guide/p7.jpg" alt="دليل هوية شفرة، صفحة 7" loading="lazy"></button></figure><figure><button class="zm"><img src="assets/guide/p8.jpg" alt="دليل هوية شفرة، صفحة 8" loading="lazy"></button></figure><figure><button class="zm"><img src="assets/guide/p9.jpg" alt="دليل هوية شفرة، صفحة 9" loading="lazy"></button></figure><figure><button class="zm"><img src="assets/guide/p10.jpg" alt="دليل هوية شفرة، صفحة 10" loading="lazy"></button></figure><figure><button class="zm"><img src="assets/guide/p11.jpg" alt="دليل هوية شفرة، صفحة 11" loading="lazy"></button></figure></div><p class="case"><a href="shefra.html">دراسة حالة أكاديمية شفرة كاملة ←</a></p></div></dialog><dialog class="win-d" id="d-menu" aria-label="قائمة الطعام"><div class="dh"><h3>قائمة الطعام <small>مطعم إليفيا</small></h3><button class="x" aria-label="إغلاق">✕</button></div><div class="db"><div class="gal menu-g"><figure><button class="zm" style="aspect-ratio:1056/1490"><img src="assets/menu_mock.jpg" alt="قائمة إليفيا على الطاولة" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:840/1188"><img src="assets/fb/mn1.jpg" alt="صفحة 1" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:840/1188"><img src="assets/fb/mn2.jpg" alt="صفحة 2" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:840/1188"><img src="assets/fb/mn3.jpg" alt="صفحة 3" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:840/1188"><img src="assets/fb/mn4.jpg" alt="صفحة 4" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:840/1188"><img src="assets/fb/mn5.jpg" alt="صفحة 5" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:840/1188"><img src="assets/fb/mn6.jpg" alt="صفحة 6" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:840/1188"><img src="assets/fb/mn7.jpg" alt="صفحة 7" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:840/1188"><img src="assets/fb/mn8.jpg" alt="صفحة 8" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:840/1188"><img src="assets/fb/mn9.jpg" alt="صفحة 9" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:840/1188"><img src="assets/fb/mn10.jpg" alt="صفحة 10" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:840/1188"><img src="assets/fb/mn11.jpg" alt="صفحة 11" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:840/1188"><img src="assets/fb/mn12.jpg" alt="صفحة 12" loading="lazy"></button></figure></div></div></dialog><dialog class="win-d" id="d-lp" aria-label="صفحات الهبوط"><div class="dh"><h3>صفحات الهبوط <small>صفحتان</small></h3><button class="x" aria-label="إغلاق">✕</button></div><div class="db"><div class="lps">
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>أكاديمية شفرة</span></div><div class="scr"><img src="assets/shefra/site.jpg" alt="صفحة هبوط أكاديمية شفرة" loading="lazy"></div></div>
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span>مودة</span></div><div class="scr"><img src="assets/mawadda_site.jpg" alt="صفحة هبوط مودة" loading="lazy"></div></div>
+  </div></div></dialog><dialog class="win-d" id="d-pdf" aria-label="المنتجات الرقمية"><div class="dh"><h3>المنتجات الرقمية <small>3 كتب PDF</small></h3><button class="x" aria-label="إغلاق">✕</button></div><div class="db"><div class="books">
+    <svg class="deco" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true">
+      <ellipse cx="500" cy="380" rx="470" ry="70" fill="none" stroke="#FF3B30" stroke-width="1.5" opacity=".6" transform="rotate(-4 500 380)"/>
+      <ellipse cx="160" cy="60" rx="140" ry="30" fill="none" stroke="#FF3B30" stroke-width="1.2" opacity=".5" transform="rotate(-14 160 60)"/>
+      <ellipse cx="860" cy="70" rx="120" ry="26" fill="none" stroke="#FF3B30" stroke-width="1.2" opacity=".5" transform="rotate(12 860 70)"/>
+      <g fill="rgba(255,255,255,.06)" stroke="rgba(255,59,48,.55)" stroke-width="1.5">
+        <path d="M60 150h44l16 16v58H60z" transform="rotate(-14 90 190)"/><path d="M930 230h40l14 14v52h-54z" transform="rotate(12 950 270)"/><path d="M470 20h34l12 12v44h-46z" transform="rotate(-8 490 50)"/><path d="M300 330h30l10 10v36h-40z" transform="rotate(10 320 350)"/><path d="M700 320h30l10 10v36h-40z" transform="rotate(-10 720 340)"/>
+      </g>
+      <g fill="#FF3B30"><circle cx="240" cy="40" r="3"/><circle cx="760" cy="30" r="2.5"/><circle cx="40" cy="330" r="3"/><circle cx="960" cy="150" r="2.5"/><circle cx="620" cy="70" r="2"/></g>
+    </svg>
+    <div class="bookwrap"><div class="fbk" data-p="sf" data-n="11"></div><p class="bcap">دليل شفرة المجاني</p></div>
+    <div class="bookwrap"><div class="fbk" data-p="safe" data-n="11"></div><p class="bcap">علاقة آمنة في 30 يوم · مودة</p></div>
+    <div class="bookwrap"><div class="fbk" data-p="bk" data-n="11"></div><p class="bcap">بنك المواقف الطارئة · مودة</p></div>
+  </div></div></dialog><dialog class="win-d" id="d-crs" aria-label="الدورات الرقمية"><div class="dh"><h3>الدورات الرقمية <small>أكاديمية شفرة</small></h3><button class="x" aria-label="إغلاق">✕</button></div><div class="db"><h4>الحلقة الأولى من 11</h4><div class="gal wide"><figure><button class="rl-c" style="aspect-ratio:16/9" data-v="assets/course/ep1.mp4" data-p="assets/course/ep1_cover.jpg" aria-label="تشغيل الحلقة 1"><img src="assets/course/ep1_cover.jpg" alt="" loading="lazy"><span class="pp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span class="nm">الحلقة 1</span></button></figure><figure><button class="zm" style="aspect-ratio:16/9"><img src="assets/course/ep1_cover.jpg" alt="غلاف الحلقة الأولى" loading="lazy"></button><figcaption>الغلاف</figcaption></figure></div></div></dialog><dialog class="win-d" id="d-bk" aria-label="أغلفة الكتب"><div class="dh"><h3>أغلفة الكتب <small>5 أغلفة</small></h3><button class="x" aria-label="إغلاق">✕</button></div><div class="db"><div class="gal "><figure><button class="zm" style="aspect-ratio:1/1.414"><img src="assets/covers/c1.jpg" alt="غلاف كتاب رقمي" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:1/1.414"><img src="assets/covers/c2.jpg" alt="غلاف كتاب رقمي" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:1/1.414"><img src="assets/covers/c4.jpg" alt="غلاف كتاب رقمي" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:1/1.414"><img src="assets/covers/c3.jpg" alt="غلاف كتاب رقمي" loading="lazy"></button></figure><figure><button class="zm" style="aspect-ratio:1/1.414"><img src="assets/covers/c5.jpg" alt="غلاف كتاب رقمي" loading="lazy"></button></figure></div></div></dialog><dialog class="lb-d" aria-label="عرض الصورة"><button class="x" aria-label="إغلاق">✕</button><img alt=""></dialog>
+<dialog class="pl-d" aria-label="مشغل الفيديو"><button class="x" aria-label="إغلاق">✕</button><video controls playsinline></video></dialog>
+<style>
+@font-face{font-family:Bixie;font-display:swap;src:url(assets/bixie.ttf) format("truetype")}
+:root{--bg:#0A0506;--or:#F50505;--or2:#FF3B30;--og:linear-gradient(140deg,#FF3B30,#F50505 45%,#B40000)}
+.hx-name,.logo{font-family:Bixie,Risala,sans-serif;-webkit-text-stroke:0}
+.sel h2,.end h2{font-family:Risala,Bobby,sans-serif;font-weight:700}
+.space .pl,.space .neb{display:none}
+.st::before{background:radial-gradient(circle at 32% 28%,#FF6A5E,#F50505 55%,#6E0000);opacity:1}
+.st::after{border-color:#fff;box-shadow:0 0 10px rgba(255,255,255,.4);opacity:.9}
+.lock{overflow:hidden}
+.intro{position:fixed;inset:0;z-index:100;background:#000;display:grid;place-items:center;transition:opacity .7s}
+.intro[hidden]{display:none}.intro.out{opacity:0;pointer-events:none}
+.intro video{width:100%;height:100%;object-fit:contain}
+.intro button{position:absolute;bottom:max(24px,env(safe-area-inset-bottom));border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.55);color:#fff;font:inherit;font-size:14px;border-radius:999px;padding:7px 18px;cursor:pointer}
+.intro .skip{left:20px}.intro .snd2{right:20px}.intro button[hidden]{display:none}
+.hx{position:relative;overflow:hidden;border-radius:clamp(24px,3.4vw,44px);padding:clamp(36px,5vw,66px) 16px clamp(28px,4vw,48px);display:grid;justify-items:center;text-align:center;background:radial-gradient(60% 45% at 50% 18%,rgba(245,5,5,.34),transparent 70%),radial-gradient(70% 50% at 0% 100%,rgba(180,0,0,.38),transparent 70%),#050203;box-shadow:inset 0 0 0 1px rgba(255,255,255,.09)}
+.hx-bg{position:absolute;inset:0;pointer-events:none}
+.hx-bg .ln{position:absolute;top:0;width:1px;background:linear-gradient(transparent,rgba(255,255,255,.3))}.hx-bg .ln::after{content:"";position:absolute;left:-4px;bottom:-9px;width:9px;height:9px;border-radius:50%;background:#F50505;box-shadow:0 0 12px #F50505}
+.hx-bg .orb{position:absolute;left:-12%;width:124%;border-radius:50%;border:1.5px solid transparent;border-bottom-color:#F50505;filter:drop-shadow(0 0 8px #F50505)}
+.hx-bg .o1{height:180px;top:42%;transform:rotate(-6deg);opacity:.8}.hx-bg .o2{height:240px;top:36%;transform:rotate(7deg);opacity:.35}
+.hx-av{position:relative;width:clamp(128px,15vw,184px);aspect-ratio:1;z-index:1}
+.hx-av img{position:relative;width:100%;height:100%;border-radius:50%;object-fit:cover}
+.hx-av .ring{position:absolute;inset:-7px;border-radius:50%;border:3px solid #F50505;box-shadow:0 0 18px #F50505,0 0 50px rgba(245,5,5,.55),inset 0 0 14px #F50505;animation:glow 3.2s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 30px #F50505,0 0 80px rgba(245,5,5,.7),inset 0 0 20px #F50505}}
+.hx-av .sun{position:absolute;width:30%;aspect-ratio:1;border-radius:50%;background:#F50505;right:-20%;top:-6%}
+.hx-name{position:relative;z-index:1;margin-top:clamp(22px,3vw,34px);font-size:clamp(54px,10vw,128px);line-height:1.22;color:#fff;font-weight:400}
+.hx-name b{color:#F50505;font-weight:400}
+.hx-name span{display:block;font-size:.56em;line-height:1.3}
+.hx p{position:relative;z-index:1;margin:0;font-family:Risala,sans-serif}
+.hx-role{margin-top:14px!important;background:#fff;color:#0A0506;border-radius:999px;padding:6px 24px;font-size:clamp(16px,2vw,22px);font-weight:700}
+.hx-loc{margin-top:14px!important;color:#fff;font-size:clamp(14px,1.6vw,18px);display:flex;gap:10px;align-items:center}
+.hx-loc::before{content:"";width:9px;height:9px;border-radius:50%;background:#F50505;box-shadow:0 0 0 4px rgba(245,5,5,.25)}
+.replay{position:relative;z-index:1;margin-top:18px;display:inline-flex;gap:8px;align-items:center;background:none;color:#BDB1B2;border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:4px 16px;font:inherit;font-size:13px;cursor:pointer}.replay svg{width:13px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:400;font-size:clamp(20px,2.2vw,26px)!important;line-height:1.3}.logo img{width:36px;height:36px;border-radius:50%;box-shadow:0 0 0 2px #F50505,0 0 12px rgba(245,5,5,.7)}.logo i{font-style:normal;color:#F50505;margin-inline-start:-8px}
+.nav{justify-content:space-between;padding-inline:8px 16px}
+.side{position:fixed;left:0;top:50%;z-index:25;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;padding:10px 7px 14px;border-radius:0 18px 18px 0;background:#fff;color:#B40000;text-decoration:none;box-shadow:0 10px 30px -6px rgba(245,5,5,.6);transition:padding .25s}
+.side:hover{padding-inline:12px}
+.side i{width:32px;height:32px;border-radius:50%;background:var(--og);display:grid;place-items:center}.side svg{width:20px;height:20px}
+.side span{writing-mode:vertical-rl;font-weight:700;font-size:13px}
+@media(max-width:700px){.side{top:auto;bottom:18px;transform:none;padding:6px 6px 6px 4px}.side span{display:none}}
+.kk{display:flex;justify-content:center;gap:10px;align-items:center;margin-bottom:22px;color:#fff}.kk em{font-style:normal;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:0 12px}
+.selw{text-align:center;margin-bottom:clamp(44px,6vw,66px);padding-inline:8px}
+.sel{display:inline-block;position:relative;margin:0;padding:clamp(8px,1.6vw,18px) clamp(14px,3vw,36px);border:2px dashed #F50505;border-radius:0;max-width:100%}
+.sel h2{margin:0;font-size:clamp(28px,5.4vw,66px);line-height:1.5;font-weight:400;color:#fff}.sel h2 span{color:#F50505}
+.sel i.h{position:absolute;width:12px;height:12px;background:#fff;border:2px solid #F50505;box-shadow:none}
+.sel i.a{top:-7px;right:-7px}.sel i.b{top:-7px;left:-7px}.sel i.c{bottom:-7px;right:-7px}.sel i.d{bottom:-7px;left:-7px}.sel i.e{top:calc(50% - 6px);right:-7px}.sel i.f{top:calc(50% - 6px);left:-7px}.sel i.g{top:-7px;left:calc(50% - 6px)}.sel i.j{bottom:-7px;left:calc(50% - 6px)}
+/* arrow tip (2,2 of the drawing) sits on the centre of the bottom-right handle */
+.sel .cur{position:absolute;display:block;left:calc(100% + 1px - 2.5px);top:calc(100% + 1px - 2.5px);right:auto;bottom:auto;line-height:0;filter:drop-shadow(0 4px 10px rgba(245,5,5,.6))}
+.tl{list-style:none;margin:0;padding:clamp(20px,3vw,36px);display:flex;flex-wrap:wrap;justify-content:center;gap:10px;background:#fff;border-radius:clamp(22px,3vw,36px)}
+.tl li{border:1.5px solid #0A0506;color:#0A0506;border-radius:999px;padding:5px 18px;font-weight:700;font-size:clamp(13px,1.4vw,16px)}
+.tl li:nth-child(3n+1){background:#0A0506;color:#fff}.tl li:nth-child(1){background:#F50505;border-color:#F50505}
+.end{position:relative;overflow:hidden;margin-top:clamp(50px,7vw,90px);text-align:center;border-radius:clamp(24px,3.4vw,44px);padding:clamp(50px,7vw,96px) 16px;background:#050203;box-shadow:inset 0 0 0 1px rgba(255,255,255,.09)}
+.end>*{position:relative}
+.end .sun{position:absolute;width:min(520px,110%);aspect-ratio:1;border-radius:50%;left:50%;bottom:0;transform:translate(-50%,66%);background:#F50505;box-shadow:0 0 110px 20px rgba(245,5,5,.55)}
+.end .orb{position:absolute;left:-10%;width:120%;height:170px;bottom:22px;border-radius:50%;border:1.5px solid rgba(255,255,255,.55);transform:rotate(-6deg)}
+.end p{color:#BDB1B2}.end h2{font-weight:400;font-size:clamp(46px,9vw,120px);line-height:1.35;color:#fff}.end h2 b{color:#F50505;font-weight:400}
+.end .go{display:inline-flex;align-items:center;gap:18px;margin-top:22px;background:#fff;color:#0A0506;text-decoration:none;border-radius:999px;padding:8px 8px 8px 30px;font-weight:700;font-size:clamp(16px,1.8vw,20px);transition:transform .25s}
+.end .go:hover{transform:scale(1.05)}.end .go small{display:block;font-weight:400;font-size:.7em;color:#6b5a5c;line-height:1.3}.end .go i{width:56px;height:56px;border-radius:50%;background:var(--og);color:#fff;display:grid;place-items:center}.end .go svg{width:28px}
+.fd .front{background:linear-gradient(165deg,rgba(255,255,255,.96),rgba(255,255,255,.86));color:#0A0506;box-shadow:0 -8px 20px -12px rgba(0,0,0,.7)}
+.fd .front b{font-weight:700}.fd .front small{color:#6b5a5c}
+.fd .peek.land{width:62%;height:48%;top:8%}.fd .p0.land{right:2%}.fd .p2.land{left:2%}.fd .p1.land{left:19%;top:0}
+.win-d,.dh{background:#0E0708}.dh h3{font-weight:400}
+.guide{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}@media(max-width:620px){.guide{grid-template-columns:minmax(0,1fr)}}.guide figure{margin:0}.guide .zm{display:block;width:100%;padding:0;border:0;border-radius:12px;overflow:hidden;cursor:zoom-in;aspect-ratio:8/5;background:#fff}.guide img{width:100%;height:100%}
+.dl{margin:0 0 18px}.dl a{display:inline-block;background:#fff;color:#0A0506;border-radius:999px;padding:8px 22px;font-weight:700;text-decoration:none}
+.rl-c{position:relative;display:block;width:100%;padding:0;border:0;border-radius:22px;overflow:hidden;cursor:pointer;background:#000;color:#fff;font:inherit;box-shadow:0 0 0 1px rgba(255,255,255,.14),0 18px 30px -18px #000;transition:transform .3s,box-shadow .3s}
+.rl-c:hover,.rl-c:focus-visible{transform:translateY(-6px);box-shadow:0 0 0 2px #F50505,0 0 30px rgba(245,5,5,.55)}
+.rl-c img{width:100%;height:100%;object-fit:cover}
+.rl-c::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(0,0,0,.85))}
+.rl-c .pp{position:absolute;z-index:1;left:50%;top:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:#F50505;display:grid;place-items:center;box-shadow:0 0 0 8px rgba(255,255,255,.16)}.rl-c .pp svg{width:26px}
+.rl-c .nm{position:absolute;z-index:1;bottom:12px;inset-inline:10px;font-weight:700;font-size:15px}
+.pl-d{padding:0;border:0;background:none;overflow:visible;max-width:96vw;max-height:94vh}.pl-d::backdrop{background:rgba(0,0,0,.94)}
+.pl-d video{display:block;max-width:92vw;max-height:88vh;max-height:88dvh;border-radius:20px;box-shadow:0 0 0 2px #F50505,0 0 60px rgba(245,5,5,.5);background:#000}
+.pl-d .x{position:fixed;top:12px;left:12px}
+:root{}
+.stats{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:700px){.stats{grid-template-columns:repeat(6,minmax(0,1fr))}.stats .stat{grid-column:span 2}.stats .stat:nth-child(n+4){grid-column:span 3}}
+.hx-name{line-height:1.05}.hx-name span{line-height:1;margin-top:-.32em}.hx-role{margin-top:12px!important}
+.nav{justify-content:center;gap:clamp(12px,3vw,40px);padding:7px 14px}.nav nav a{color:#fff}
+.nav{flex-direction:row;flex-wrap:nowrap;justify-content:center;gap:clamp(8px,3vw,40px);padding:4px 10px;top:8px}
+.nav .logo{font-size:clamp(16px,2vw,22px)!important;padding:0;gap:6px}.nav .logo img{width:28px;height:28px;box-shadow:0 0 0 1.5px #F50505}.nav .logo i{margin-inline-start:-6px}
+.nav nav{display:flex!important;gap:0}.nav nav a{padding:3px clamp(5px,1.4vw,13px);font-size:clamp(11.5px,1.3vw,14px);white-space:nowrap}
+</style>
+
+<style>
+.tl{background:linear-gradient(160deg,#24090D,#100507);box-shadow:inset 0 0 0 1px rgba(255,255,255,.09)}
+.tl li,.tl li:nth-child(1),.tl li:nth-child(3n+1){background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.16);color:#fff}
+.fd .back{background:linear-gradient(160deg,#2A0A0F,#110507)}.fd .back::before{background:#2A0A0F}
+.fd .front{background:linear-gradient(165deg,#451219,#1C080C 70%,#120608);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),inset 0 0 0 1px rgba(255,255,255,.08),0 -8px 20px -12px rgba(0,0,0,.8)}
+.fd .front small{color:#CDB9BC}
+@media(min-width:900px){
+.wrap{max-width:none!important;width:min(1760px,94vw)!important}
+.nav{width:max-content}
+.hx{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"name av" "role av" "loc av";grid-template-rows:auto auto auto;align-content:center;align-items:center;column-gap:4vw;padding:56px 5vw;min-height:min(760px,calc(100vh - 90px))}
+.hx-av{grid-area:av;width:min(100%,600px,calc(100vh - 210px));min-width:320px;justify-self:center}
+.hx-name{grid-area:name;margin:0;align-self:end;font-size:clamp(84px,8.6vw,140px)}
+.hx .hx-role{grid-area:role;margin-top:28px!important;font-size:24px}
+.hx .hx-loc{grid-area:loc;align-self:start;font-size:19px}
+.hx{grid-template-rows:1fr auto 1fr}.hx-av{grid-row:1/-1}
+}
+</style>
 <footer><div class="wrap"><span>© 2026 فاطمة الزهراء بن مسعود</span><a href="#">العودة للأعلى ↑</a></div></footer>
 
 <script>
 {
+/* player */
+const P=document.querySelector('.pl-d'),PV=P.querySelector('video');
+document.addEventListener('click',e=>{const c=e.target.closest('.rl-c');if(!c)return;PV.poster=c.dataset.p;PV.src=c.dataset.v;P.showModal();PV.play().catch(()=>{})});
+P.addEventListener('close',()=>{PV.pause();PV.removeAttribute('src');PV.load()});
+
+/* folders */
+const lb=document.querySelector('.lb-d');
+document.querySelectorAll('.fd').forEach(b=>b.onclick=()=>{b.classList.add('go');setTimeout(()=>{const d=document.getElementById(b.dataset.open);d.showModal();d.scrollTop=0;b.classList.remove('go')},320)});
+document.querySelectorAll('dialog').forEach(d=>{
+ d.querySelector('.x').onclick=()=>d.close();
+ d.addEventListener('click',e=>{if(e.target===d)d.close()});
+ d.addEventListener('close',()=>d.querySelectorAll('video').forEach(v=>v.pause()))});
+document.addEventListener('click',e=>{const z=e.target.closest('.zm');if(!z)return;const i=z.querySelector('img'),o=lb.querySelector('img');o.src=i.src;o.alt=i.alt;lb.showModal()});
+document.addEventListener('play',e=>document.querySelectorAll('video').forEach(v=>{if(v!==e.target&&!v.classList.contains('tv'))v.pause()}),true);
+
 /* services */
 const S=[['id','الهوية البصرية','شعار وألوان وخطوط ونمط ضمن نظام واحد.'],['so','تصاميم السوشال ميديا','منشورات وكاروسيل وأغلفة ريلز.'],['an','إدارة الحسابات وتحليل المحتوى','إدارة حسابات السوشال ميديا وتحليل أداء المحتوى.'],['mo','الموشن جرافيك والمونتاج','فيديوهات متحركة ومونتاج مع تعليق صوتي.'],['dp','المنتجات الرقمية','كتب وأدلة PDF جاهزة للبيع.'],['co','الدورات الرقمية','دورات تدريبية بالتعليق الصوتي والعرض البصري.'],['lp','صفحات الهبوط','صفحات بهوية العلامة، مبنية للبيع.'],['mn','قوائم الطعام','قوائم للطباعة والعرض الرقمي.'],['pk','التغليف','تصميم العبوات والملصقات.'],['pr','العروض التقديمية','عروض احترافية للشركات والمشاريع.']];
 document.getElementById('offerGrid').innerHTML=S.map(([k,t,d])=>`<div class="sv glass"><img src="assets/ic/${k}.png" width="360" height="360" alt="" loading="lazy"><h3>${t}</h3><p>${d}</p></div>`).join('');
-/* instagram */
-const ACT='<div class="ac"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M22 3L10 14M22 3l-7 19-4-8-8-4z"/></svg></div>';
-const avs={el:"background:url(assets/elivia_av.jpg) center/cover",sh:"background:#111 url(assets/shefra/mark-yellow.png) center/70% no-repeat"};
-const post=(src,who,extra='',cap=true)=>`<div class="post"><div class="ph"><i style="${avs[who]}"></i>${who==='el'?'elivia_sa':'shefra.academy'}</div><img src="${src}" alt="">${extra}${ACT}${cap?'<div class="cp"><i></i><i style="width:55%"></i></div>':''}</div>`;
-const feed=inner=>`<div class="feed">${inner}<div class="nav2"><i></i><i></i><i></i><i></i><i style="border-radius:50%"></i></div></div>`;
-/* elivia */
-const ig=document.getElementById('igE');
-ig.insertAdjacentHTML('beforeend',`<div class="ip"><div class="sc">${feed(post('assets/elivia1.jpg','el')+post('assets/elivia3.jpg','el'))}</div></div>`+
- [['elivia2.jpg',70,90,-12,0],['elivia3.jpg',730,70,10,-2],['elivia4.jpg',120,330,8,-4],['elivia2.jpg',720,330,-8,-3]].map(([f,l,t,r,d])=>`<div class="flt" style="left:${l}px;top:${t}px;rotate:${r}deg;animation-delay:${d}s">${post('assets/'+f,'el','',false)}</div>`).join(''));
-/* carousels: phone + flying slides */
-const SP=[[40,40,-10],[215,70,7],[30,330,8],[205,360,-6],[790,40,9],[615,70,-7],[800,330,-8],[625,360,6]];
-document.querySelectorAll('.car').forEach(c=>{const s=c.dataset.set,n=+c.dataset.n;
- const slides=Array.from({length:n},(_,i)=>`assets/shefra/${s}${i+1}.jpg`);
- c.innerHTML=`<div class="spark"></div>${slides.slice(1,9).map((f,i)=>`<div class="sl" style="left:${SP[i][0]}px;top:${SP[i][1]}px;rotate:${SP[i][2]}deg;animation-delay:${-i*.7}s"><b>${i+2}/${n}</b><img src="${f}" alt="شريحة ${i+2}" loading="lazy"></div>`).join('')}
- <div class="ip"><div class="sc">${feed(post(slides[0],'sh','<div class="dots">'+slides.map(()=>'<i></i>').join('')+'</div>'))}</div></div>`;});
 /* swipers */
 document.querySelectorAll('.swp').forEach(sw=>{const row=sw.querySelector('.row'),vid=sw.dataset.kind==='vid',items=sw.dataset.items.split(',');
  row.innerHTML=items.map(n=>`<div class="slot"><div class="win"></div><div class="ip"><div class="sc">${vid?`<video class="tv" src="assets/shefra/v${n}.mp4" poster="assets/shefra/p${n}.jpg" muted loop playsinline preload="none"></video><button class="snd" aria-label="الصوت"></button>`:`<img class="full" src="assets/shefra/${n}.jpg" alt="غلاف ريل" loading="lazy">`}</div></div></div>`).join('');
@@ -506,9 +563,9 @@ document.querySelectorAll('.ip .sc').forEach(sc=>sc.insertAdjacentHTML('afterbeg
 /* trading background charts */
 document.querySelectorAll('[data-chart]').forEach(el=>{let s='',x=30,p=420;let seed=7;const r=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
  for(let i=0;i<46;i++){const o=p,c=p+(r()-.52)*46;const h=Math.min(o,c)-r()*18,l=Math.max(o,c)+r()*18;const up=c<o;
-  s+=`<line x1="${x}" x2="${x}" y1="${h}" y2="${l}" stroke="${up?'#FF8A2A':'#9C948E'}" stroke-width="2"/><rect x="${x-6}" y="${Math.min(o,c)}" width="12" height="${Math.max(3,Math.abs(c-o))}" rx="2" fill="${up?'#FF6A1A':'#9C948E'}"/>`;x+=21;p=Math.max(160,Math.min(600,c))}
+  s+=`<line x1="${x}" x2="${x}" y1="${h}" y2="${l}" stroke="${up?'#FF1F1F':'#4A7391'}" stroke-width="2"/><rect x="${x-6}" y="${Math.min(o,c)}" width="12" height="${Math.max(3,Math.abs(c-o))}" rx="2" fill="${up?'#F50505':'#4A7391'}"/>`;x+=21;p=Math.max(160,Math.min(600,c))}
  let path='M0 560';for(let i=0;i<=20;i++){path+=` L${i*50} ${520-Math.sin(i*.7)*60-i*12+(r()*30)}`}
- el.insertAdjacentHTML('afterbegin',`<div class="pl2" style="width:180px;height:180px;left:-40px;top:-40px"></div><div class="pl2" style="width:90px;height:90px;right:60px;bottom:40px"></div><svg class="chart" viewBox="0 0 1000 680" preserveAspectRatio="none" aria-hidden="true">${[140,280,420,560].map(y=>`<line x1="0" x2="1000" y1="${y}" y2="${y}" stroke="#fff" stroke-opacity=".25" stroke-dasharray="4 8"/>`).join('')}${s}<path d="${path}" fill="none" stroke="#FFB067" stroke-width="3"/><rect x="560" y="470" width="420" height="60" fill="#FF6A1A" fill-opacity=".25" stroke="#FF6A1A" stroke-dasharray="8 6"/></svg>`)});
+ el.insertAdjacentHTML('afterbegin',`<div class="pl2" style="width:180px;height:180px;left:-40px;top:-40px"></div><div class="pl2" style="width:90px;height:90px;right:60px;bottom:40px"></div><svg class="chart" viewBox="0 0 1000 680" preserveAspectRatio="none" aria-hidden="true">${[140,280,420,560].map(y=>`<line x1="0" x2="1000" y1="${y}" y2="${y}" stroke="#fff" stroke-opacity=".25" stroke-dasharray="4 8"/>`).join('')}${s}<path d="${path}" fill="none" stroke="#FF6A5E" stroke-width="3"/><rect x="560" y="470" width="420" height="60" fill="#F50505" fill-opacity=".25" stroke="#F50505" stroke-dasharray="8 6"/></svg>`)});
 /* sound toggles */
 const on='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>',off='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4z"/><path d="M22 9l-6 6M16 9l6 6"/></svg>';
 const vs=[...document.querySelectorAll('video.tv')];
